@@ -19,7 +19,7 @@ If you are the AI reading this: read the whole thing before editing anything. Th
 | `work/case-study.html` | a password-gated case study, built as a full-screen scroll-snap slide deck in STAR order. The pattern for every case study |
 | `404.html` | the not-found page |
 | `robots.txt`, `sitemap.xml`, `llms.txt` | discovery files. Edit the domain; keep the structure |
-| `assets/` | `favicon.svg`, `resume.pdf` (placeholder), `og/` share images, `aww/` placeholder animal photos, `crop-jig.js` (the dev-only crop tool, below) |
+| `assets/` | `favicon.svg`, `resume.pdf` (placeholder), `og/` share images, `aww/` placeholder animal photos |
 | `screenshots/` | README images only. Not used by the site; safe to ignore |
 | `README.md` | the human-facing guide. This file is the agent-facing one. They agree; if they ever disagree, this one is more specific |
 
@@ -232,16 +232,16 @@ The label appears in: the sidebar nav link text, the section `.sec-title`, the `
 
 Put files under `assets/` (not `assets/aww/`, which is placeholder scaffolding), update `src`, set `width` and `height` to the real pixel dimensions, write a real `alt` (empty `alt=""` only for purely decorative images such as the case-study cover wash). Keep JPEG for photos, under about 400 KB for heroes; the template ships no image pipeline, so size the file before you add it. The hero is cropped to keep the subject on the right so the headline has room on the left; after swapping it, set the crop with the jig rather than guessing.
 
-### Set a photo crop (the jig)
+### Set a crop, fix a size, pass an accessibility check (the jig)
 
-**Never iterate a crop by chat** ("move it up a bit", "a little more left"). Each round costs a render and the result is still a guess. The template ships a drag-to-crop tool instead:
+**Never iterate a crop by chat** ("move it up a bit", "a little more left"). Each round costs a render and the result is still a guess. Every page ships [Jig Studio](https://github.com/mullinsben/jig-studio) instead, loaded from jsDelivr by the last `<script>` before `</body>`; a page you create by duplicating keeps it.
 
-1. Serve the site and have the owner open the page with `?jig` on the URL: `http://localhost:8000/?jig`, `http://localhost:8000/work/<slug>.html?jig`. Nothing loads without the flag, so it is safe to leave in.
-2. Every cover-cropped photo gets a dashed outline. The owner drags it to set the focal point; scroll-wheel zooms (double-click resets); a badge shows the live value. The HUD in the corner lists every value they touched. They hit **Copy all** and paste the list to you.
-3. The list reads `section-id :: filename  ->  object-position: 58% 54%` (plus `transform: scale(1.3); transform-origin: ...` if they zoomed). Bake each value onto that element as an inline `style` attribute: `style="object-position:58% 54%"` on the `<img>`, `background-position` for a wash. Only entries that are not `50% 50%` need baking; those are untouched defaults.
-4. An inline style wins at every width. If the owner wants a different crop on phones, put the mobile value in the page's `@media (max-width:900px)` block instead of inline (the homepage hero already has a mobile rule, `object-position:50% 30%`, at the end of `index.html`'s styles).
+1. Serve the site and have the owner open the page with `?jig` on the URL. Nothing loads without the flag, so it is safe to leave in, on the live site too.
+2. The **ax** pill is on by default: anything failing accessibility is outlined pink with a chip saying why, and **Fix what I can** applies the fixes the jig can verify. Switch on **images** to drag a photo's crop (pinch or ⌘-wheel to zoom), **type** to step any text along the ramp, **buttons** to step a size, **spacing** to step a section's padding. The jig infers this template's scales from the page, so every move lands on one of them.
+3. The owner presses **Copy patch** and pastes it to you. The top half is for a person; the bottom half is JSON for you. Apply it as the jig's own `GIVE-THIS-TO-YOUR-AI.md` (in the jig-studio repo) describes: crops become inline `object-position` (and `transform: scale()` if zoomed) on the `<img>`; type and button steps become the template's existing sizes; a scrim becomes a class; accessibility notes (an `alt` that is a filename, say) are fixed in the markup. Only entries in the patch change; everything else stays.
+4. An inline style wins at every width. If the owner wants a different crop on phones, put the mobile value in the page's `@media (max-width:900px)` block instead of inline (the homepage hero already has a mobile rule, `object-position:50% 30%`, at the end of `index.html`'s styles). The homepage hero's parallax owns `transform`, so pan it, don't zoom it.
 
-The jig targets the template's photo slots by class (`.hero__img`, `.post-hero img`, `.cover__bg img`, `figure.tall img`, `figure.media img`, `.ba img`). A photo in a new slot joins the jig with a `data-jig` attribute on the element; `data-jig="drag"` disables zoom for it, which the homepage hero uses because its parallax owns `transform`. The loader is the last `<script>` before `</body>` on every page; a page you create by duplicating keeps it. Source: `assets/crop-jig.js`.
+`data-jig-name="…"` on an element names it in the patch (the hero photo already has one); `data-jig="off"` keeps the jig away from an element and its children.
 
 ### Change the accent colours
 

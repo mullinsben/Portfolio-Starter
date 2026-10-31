@@ -31,7 +31,6 @@ portfolio-starter/
 │   └── case-study.html            # gated case study as a STAR scroll-snap slide deck
 └── assets/
     ├── favicon.svg
-    ├── crop-jig.js                # dev-only drag-to-crop tool; add ?jig to any page URL
     ├── resume.pdf                 # placeholder — swap for your own (homepage links to it)
     └── aww/                       # cute-animal placeholder images (swap for real art)
 ```
@@ -104,9 +103,9 @@ The manual steps below are the same work by hand.
 | In-body figure (`figure.media`) | essays | wide | ~1000×800 |
 | Before/after pair | `work/case-study.html` | square-ish | ~1000×830 |
 
-### Setting a crop: the jig
+### Jig Studio is built in
 
-Every page with photos ships a dev-only drag-to-crop tool. Add `?jig` to the URL (`http://localhost:8000/?jig`), drag any photo to set its focal point, scroll to zoom, then hit **Copy all** in the corner HUD and paste the list to your AI; it bakes the values in as inline styles. Nothing loads without the flag, so it is safe to leave in. Source: `assets/crop-jig.js`.
+Every page ships the [Jig Studio](https://github.com/mullinsben/jig-studio) loader. Add `?jig` to any URL (`http://localhost:8000/?jig`, or your live site) and the page becomes measurable: accessibility failures turn pink and one click fixes most of them; drag a photo to set its crop, step a heading along the type ramp, resize a button, tighten a section, every move landing on a step the site already has. Press **Copy patch** and paste it to your AI with this repo's `GIVE-THIS-TO-YOUR-AI.md`; it bakes the values in. Nothing loads without the flag, so it is safe to leave in. The jig loads from jsDelivr, pinned to a release; bump the version in the loader when you want a newer one. The full tour: [benjaminmullins.tv/lab/jig-studio](https://benjaminmullins.tv/lab/jig-studio).
 
 ---
 

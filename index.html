@@ -555,7 +555,7 @@
   <!-- ====== home / hero ====== -->
   <section class="hero" id="home">
     <!-- Swap this placeholder for your own portrait or hero art. -->
-    <img class="hero__img" data-jig="drag"
+    <img class="hero__img" data-jig-name="Hero photo"
          src="assets/aww/hero-dog-stack.jpg"
          width="1300" height="2329"
          alt="Three puppies stacked in a tower, facing the text — your hero image goes here.">
@@ -974,8 +974,8 @@
 })();
 </script>
 
-<!-- dev only: open the page with ?jig to drag-set photo crops (see assets/crop-jig.js) -->
-<script>if(location.search.indexOf('jig')>-1){var j=document.createElement('script');j.src='/assets/crop-jig.js';document.body.appendChild(j);}</script>
+<!-- Jig Studio (https://github.com/mullinsben/jig-studio): does nothing until someone adds ?jig to the URL. Then the page becomes measurable: nudge crops, type, buttons and spacing within the site's own scales, audit accessibility, copy a patch for your AI. -->
+<script>if(location.search.indexOf('jig')>-1){var j=document.createElement('script');j.src='https://cdn.jsdelivr.net/gh/mullinsben/jig-studio@v0.1.1/jig.js';document.body.appendChild(j);}</script>
 
 </body>
 </html>
