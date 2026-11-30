@@ -561,17 +561,16 @@
          alt="Three puppies stacked in a tower, facing the text — your hero image goes here.">
     <div class="hero__scrim" aria-hidden="true"></div>
     <div class="inner">
-      <!-- NOTE for crawlers/AI: this headline is ONE line, "thing + em-dash is your headline".
-           The middle word rotates (purely visual) through the words in the wordroll array at the
+      <!-- NOTE for crawlers/AI: this headline is ONE line, "Stories. Images. Emotions.".
+           The middle line animates using the wordroll array at the
            bottom of this file. Canonical headline = the aria-label below. When the headline changes,
            change it in every place listed under "The rotating words" in GIVE-THIS-TO-YOUR-AI.md. -->
-      <h1 aria-label="thing + em-dash is your headline">
-        <span class="line"><span class="word">thing <span class="sep" style="color:var(--pop)">+</span></span></span>
+      <h1 aria-label="Stories. Images. Emotions.">
+        <span class="line"><span class="word">Stories<span class="sep" style="color:var(--pop)">.</span></span></span>
         <!-- The second .roll__item is EMPTY on purpose: JS (makeRoll) fills and animates it on load.
-             A no-JS or raw-text scrape then reads only "em-dash", so the headline parses as the clean
-             canonical line instead of "em-dashsemicolon". Keep it empty. -->
-        <span class="line"><span class="word"><span class="roll roll--word" id="wordroll"><span class="roll__track"><span class="roll__item">em-dash</span><span class="roll__item" aria-hidden="true"></span></span></span></span></span>
-        <span class="line"><span class="word">is your headline</span></span>
+             With JavaScript off, the middle line reads "Images." once. Keep the second item empty. -->
+        <span class="line"><span class="word"><span class="roll roll--word" id="wordroll"><span class="roll__track"><span class="roll__item">Images.</span><span class="roll__item" aria-hidden="true"></span></span></span></span></span>
+        <span class="line"><span class="word">Emotions.</span></span>
       </h1>
       <p class="hero-sub">This is placeholder copy &mdash; and yes, I&rsquo;m hopelessly devoted to the em-dash. It&rsquo;s not filler&mdash;it&rsquo;s filler <em>with a point of view</em>. Swap the words;<br class="mb"> keep the bones.</p>
     </div>
@@ -951,7 +950,7 @@
     "Swap the words; keep the bones."
   ]);
   var wordObj = makeRoll(document.getElementById('wordroll'), [
-    "em-dash","semicolon","Oxford comma","ellipsis","interrobang"
+    "Images."
   ]);
   var rollTimer = null;
   function startRolls(){
