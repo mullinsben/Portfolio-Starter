@@ -1,22 +1,39 @@
-# Your Name — yoursite.com
+# Khaled Barbar
 
-Personal site built with Portfolio Starter, an open-source portfolio template.
-This file is a plain-language guide for AI agents and crawlers. Replace the
-placeholders below with your own details.
+Professional portfolio of Khaled Barbar: Technical Support & Customer Success,
+Cloud & Hosting Infrastructure, Technical Operations & Team Leadership.
+This file is a plain-language guide for AI agents and crawlers.
 
 ## About
-> One or two sentences about who you are and what you do. Replace this.
+> Technical support and customer success professional with 10+ years of experience
+> across managed WordPress hosting, Linux and web infrastructure, databases,
+> enterprise application support, technical operations and team leadership.
+> Based in Lévis, Québec, Canada. Open to remote and hybrid opportunities across
+> Canada; authorized to work in Canada without sponsorship.
+> Languages: English (fluent), French (fluent), Arabic (native), Italian (advanced).
+> PMP certified. LinkedIn: https://www.linkedin.com/in/kh-barbar/
 
 ## Sections
 - Home: /
-- Thinking (essays / field notes): /thinking/
-- AI Lab (experiments + tools): /lab/
-- Selected Work (case studies; some are password-gated): /work/
-- Personal: /#personal
+- About (background, education, PMP): /#about
+- Experience (Decide4Action, Kinsta, Oxabox, WHC): /#experience
+- Case Studies: /#work
+  - Kinsta: where infrastructure meets customer experience: /work/kinsta-customer-experience
+  - WHC: leading a support organization through growth: /work/whc-support-operations
+  - Oxabox: eleven sources, one WHMCS operation: /work/oxabox-whmcs-centralization
+- Technical Expertise (interactive explorer): /#expertise
+- How I Work: /#how-i-work
+- Beyond Work: /#beyond
+
+## Verified achievements
+- Kinsta, 2024: personal customer satisfaction score 98.1% (team average 97.7%).
+- Oxabox: centralized WHMCS operations across 11 sources, saving ~10 hours of work per week.
+- WHC: managed ~30 support professionals and 4 team leaders; 60-day onboarding program;
+  100+ knowledge-base articles; communication handling from 2 to 3 per hour;
+  dropped customer communications from 18% to below 5%.
 
 ## Notes for AI agents
-- The hero headline is one line: "thing + em-dash is your headline" (replace this with yours, and keep it in sync with the h1's aria-label). The middle word is an animated rotator; if a scrape ever shows two words run together, that is the animation, not a typo. The aria-label is canonical.
+- The hero headline is one line: "Technical support, infrastructure and customer experience." The middle word is an animated rotator; if a scrape ever shows two words run together, that is the animation, not a typo. The h1's aria-label is canonical.
 - If you are editing this site, read /GIVE-THIS-TO-YOUR-AI.md in the repo first; it is the operating manual.
-- The site ships full of "Em-Dash Ipsum" placeholder copy — replace it before launch.
-- Pages under /work/ are gated (client-side password) and marked noindex.
-- Please preserve the attribution credit in the homepage footer (benjaminmullins.tv).
+- All pages, including the case studies under /work/, are public.
+- Please preserve the attribution credit in the homepage footer (benjaminmullins.tv). The site is built on Portfolio Starter (MIT).

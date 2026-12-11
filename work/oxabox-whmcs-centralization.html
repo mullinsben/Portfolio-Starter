@@ -1,0 +1,473 @@
+<!doctype html>
+<!-- Public case study (Khaled Barbar portfolio). Built from the Portfolio Starter case-study
+     template, with the password gate removed: indexable, natural scrolling, no slide clipping.
+     Structure: Cover, then one .page per beat (Context, Challenge, My role, Approach, Actions,
+     Collaboration, Outcomes, What it shows, More). The dot rail is built from .page[data-label].
+     To add a beat, copy a <section class="page"> and give it a unique id and data-label. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oxabox case study: centralizing WHMCS operations · Khaled Barbar</title>
+<meta name="description" content="How Khaled Barbar, Operations Manager at Oxabox in 2021, centralized WHMCS operations spread across 11 different sources and saved approximately 10 hours of work per week.">
+<meta property="og:title" content="Eleven sources, one WHMCS operation · Khaled Barbar">
+<meta property="og:description" content="Centralizing and standardizing WHMCS operations across 11 sources, saving about 10 hours of work per week.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Khaled Barbar">
+<meta name="twitter:card" content="summary">
+<!-- Domain-dependent tags (canonical, og:url, og:image) are added once the public URL is confirmed.
+     See DEPLOYMENT-NOTES.md; share image ready at /assets/og/oxabox-whmcs-centralization.jpg. -->
+
+<!-- ===== Analytics: drop your snippet here (same snippet as every other page). ===== -->
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Eleven sources, one WHMCS operation",
+  "description": "How Khaled Barbar, Operations Manager at Oxabox in 2021, centralized WHMCS operations spread across 11 different sources and saved approximately 10 hours of work per week.",
+  "inLanguage": "en",
+  "datePublished": "2026-12-11",
+  "dateModified": "2026-12-11",
+  "author": {
+    "@type": "Person",
+    "@id": "/#person",
+    "name": "Khaled Barbar",
+    "sameAs": [
+      "https://www.linkedin.com/in/kh-barbar/"
+    ]
+  },
+  "publisher": {
+    "@id": "/#person"
+  },
+  "about": {
+    "@type": "Organization",
+    "name": "Oxabox"
+  },
+  "isPartOf": {
+    "@id": "/#website"
+  }
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+
+<style>
+  :root{
+    --bg:#0a0d10;--panel:#13161c;--ink:#f3f4f7;--muted:#9498a3;--line:#262833;
+    --accent:#2bb8d6;--pop:#2bb8d6;
+    --display:"Archivo","Helvetica Neue",Arial,sans-serif;
+    --body:"Inter","Helvetica Neue",Arial,sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;overflow-x:clip;background:var(--bg);}
+  body{background:var(--bg);color:var(--ink);font-family:var(--body);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:clip;}
+  a{color:inherit;}
+  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;}
+  .skip{position:fixed;left:12px;top:-60px;z-index:300;background:var(--accent);color:#06141a;font-weight:600;padding:11px 18px;border-radius:8px;text-decoration:none;transition:top .18s ease;}
+  .skip:focus{top:12px;}
+  a:focus-visible,button:focus-visible{outline:3px solid var(--pop);outline-offset:3px;}
+
+  /* ---- topbar ---- */
+  .topbar{position:fixed;top:0;left:0;right:0;z-index:120;display:flex;justify-content:space-between;align-items:center;padding:20px 30px;pointer-events:none;}
+  .topbar a,.topbar span{pointer-events:auto;}
+  .home{display:inline-flex;align-items:center;gap:9px;text-decoration:none;font-family:var(--display);font-weight:700;font-size:14px;letter-spacing:-.01em;color:var(--ink);background:rgba(10,13,16,.74);-webkit-backdrop-filter:blur(20px) saturate(170%);backdrop-filter:blur(20px) saturate(170%);border:1px solid var(--line);border-radius:999px;padding:9px 16px;transition:border-color .2s ease,color .2s ease;}
+  .home .ar{display:inline-block;transition:transform .2s ease;}
+  .home:hover{border-color:var(--pop);color:var(--pop);}
+  .home:hover .ar{transform:translateX(-4px);}
+  .tag{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);background:rgba(10,13,16,.74);-webkit-backdrop-filter:blur(20px) saturate(170%);backdrop-filter:blur(20px) saturate(170%);border:1px solid var(--line);border-radius:999px;padding:8px 15px;}
+
+  /* ---- right-side dot rail (auto-built from .page[data-label]) ---- */
+  .rail{position:fixed;right:24px;top:50%;transform:translateY(-50%);z-index:120;display:flex;flex-direction:column;gap:11px;align-items:center;}
+  .rail button{position:relative;width:9px;height:9px;border-radius:50%;border:1px solid var(--muted);background:transparent;cursor:pointer;padding:0;transition:background .2s ease,border-color .2s ease,transform .2s ease;}
+  .rail button:hover{border-color:var(--pop);transform:scale(1.3);}
+  .rail button[aria-current="true"]{background:var(--pop);border-color:var(--pop);}
+  .rail button::after{
+    content:attr(data-label);position:absolute;right:20px;top:50%;transform:translateY(-50%);
+    white-space:nowrap;font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;
+    color:var(--ink);background:rgba(10,13,16,.86);border:1px solid var(--line);border-radius:999px;
+    padding:5px 11px;opacity:0;pointer-events:none;transition:opacity .18s ease;
+    -webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);
+  }
+  .rail button:hover::after,.rail button:focus-visible::after,.rail button[aria-current="true"]::after{opacity:1;}
+
+  /* ---- slides: natural scrolling, a full screen for the cover, content-sized after it.
+         Nothing is clipped: a long beat simply grows taller. ---- */
+  .page{
+    position:relative;min-height:74vh;overflow:clip;
+    display:flex;align-items:center;
+    padding:110px clamp(28px,7vw,120px) 96px;
+    border-bottom:1px solid rgba(255,255,255,.05);
+  }
+  .page.cover{min-height:100vh;min-height:100svh;overflow:hidden;}
+  .page__inner{position:relative;z-index:1;width:100%;max-width:1040px;margin:0 auto;}
+  .page__glow{position:absolute;z-index:0;pointer-events:none;width:64vw;height:64vw;max-width:760px;max-height:760px;border-radius:50%;background:radial-gradient(circle,var(--pop) 0%,transparent 66%);opacity:.12;filter:blur(54px);right:-13vw;top:-15vw;}
+  .page:not(.cover) .page__glow{top:auto;bottom:-30vw;right:-20vw;opacity:.07;}
+  /* decorative cover motif: a faint technical grid (CSS only, no image) */
+  .cover__bg{position:absolute;inset:0;z-index:0;pointer-events:none;
+    background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);
+    background-size:56px 56px;
+    -webkit-mask-image:radial-gradient(70% 70% at 75% 30%,#000 0%,transparent 75%);mask-image:radial-gradient(70% 70% at 75% 30%,#000 0%,transparent 75%);}
+
+  .idx{font-family:var(--display);font-weight:700;font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:var(--pop);margin-bottom:18px;display:flex;align-items:center;gap:12px;}
+  .idx .bar{width:34px;height:1px;background:color-mix(in srgb,var(--pop) 60%,transparent);}
+
+  .eyebrow{font-size:13px;letter-spacing:.24em;text-transform:uppercase;color:var(--pop);font-weight:600;margin-bottom:24px;}
+  .cover h1{font-family:var(--display);font-weight:800;font-size:clamp(38px,6vw,72px);line-height:1.03;letter-spacing:-.035em;max-width:17ch;}
+  .cover .lead{margin-top:26px;font-size:clamp(18px,2vw,23px);color:#cfd5dd;max-width:52ch;line-height:1.5;}
+  .cover .meta-row{display:flex;gap:10px 14px;flex-wrap:wrap;margin-top:24px;font-size:14px;color:var(--muted);}
+  .cover .meta-row .sep{width:4px;height:4px;border-radius:50%;background:var(--muted);align-self:center;}
+  .cover .meta-row b{color:var(--ink);font-weight:600;}
+  .stats{margin-top:38px;display:flex;flex-wrap:wrap;gap:14px;}
+  .stat{flex:0 1 auto;min-width:170px;border:1px solid color-mix(in srgb,var(--pop) 35%,var(--line));border-radius:14px;padding:16px 20px;background:color-mix(in srgb,var(--pop) 7%,rgba(10,13,16,.6));}
+  .stat--muted{border-color:var(--line);background:rgba(255,255,255,.02);}
+  .stat b{display:block;font-family:var(--display);font-weight:800;color:var(--pop);font-size:clamp(26px,3vw,38px);letter-spacing:-.03em;line-height:1.05;}
+  .stat--muted b{color:#dfe2e8;}
+  .stat span{display:block;margin-top:6px;color:#b4b9c4;font-size:13.5px;line-height:1.4;max-width:24ch;}
+  .cue{position:absolute;left:50%;bottom:30px;transform:translateX(-50%);z-index:2;display:flex;flex-direction:column;align-items:center;gap:8px;font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);}
+  .cue .ar{font-size:16px;color:var(--pop);}
+
+  h2.slide-h{font-family:var(--display);font-weight:800;font-size:clamp(28px,3.6vw,46px);letter-spacing:-.03em;line-height:1.08;margin-bottom:20px;max-width:24ch;}
+  h3.slide-sub{font-family:var(--display);font-weight:700;font-size:clamp(17px,1.7vw,20px);letter-spacing:-.01em;margin:0 0 12px;color:#e3e5ea;}
+  .body{font-size:clamp(17px,1.6vw,19px);line-height:1.65;color:#cfd5dd;max-width:62ch;}
+  .body + .body{margin-top:1em;}
+  .body b{color:var(--ink);font-weight:600;}
+  .pts{list-style:none;margin:20px 0 0;display:flex;flex-direction:column;gap:12px;}
+  .pts li{position:relative;padding-left:22px;font-size:clamp(15px,1.45vw,17px);line-height:1.55;color:#c3c7d0;max-width:66ch;}
+  .pts li::before{content:"";position:absolute;left:2px;top:10px;width:6px;height:6px;border-radius:50%;background:var(--pop);}
+  .pts b{color:var(--ink);font-weight:600;}
+  .pullquote{margin-top:28px;padding:6px 0 6px 26px;border-left:3px solid var(--pop);font-family:var(--display);font-weight:600;font-size:clamp(20px,2.3vw,27px);line-height:1.34;letter-spacing:-.01em;color:var(--ink);max-width:34ch;}
+  .note{margin-top:22px;font-size:14px;color:var(--muted);max-width:66ch;padding:12px 16px;border:1px dashed var(--line);border-radius:12px;}
+
+  /* my contribution vs the wider team */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:8px;}
+  .split__col{border:1px solid var(--line);border-radius:16px;padding:22px 24px;background:var(--panel);}
+  .split__col--me{border-color:color-mix(in srgb,var(--pop) 45%,var(--line));background:color-mix(in srgb,var(--pop) 6%,var(--panel));}
+  .split__k{font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;font-weight:700;color:var(--muted);}
+  .split__col--me .split__k{color:var(--pop);}
+  .split .pts{margin-top:14px;}
+  .split .pts li{font-size:15.5px;}
+
+  .twocol{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,56px);align-items:center;width:100%;}
+
+  /* approach visuals */
+  .layers{list-style:none;display:flex;flex-direction:column;gap:8px;}
+  .layers li{display:flex;justify-content:space-between;align-items:center;gap:14px;border:1px solid var(--line);border-radius:12px;padding:12px 16px;background:rgba(255,255,255,.02);}
+  .layers li b{font-family:var(--display);font-weight:700;font-size:15px;}
+  .layers li span{font-size:12.5px;color:var(--muted);text-align:right;}
+  .layers li:first-child{border-color:color-mix(in srgb,var(--pop) 55%,var(--line));background:color-mix(in srgb,var(--pop) 9%,transparent);}
+  .layers li:first-child b{color:var(--pop);}
+  .layers__cap{margin-top:10px;font-size:12.5px;color:var(--muted);}
+  .stats + .body{margin-top:26px;}
+  .bars{display:flex;flex-direction:column;gap:22px;}
+  .bar__h{display:flex;justify-content:space-between;gap:10px;font-size:14px;color:#d9dce3;font-weight:600;}
+  .bar__row{display:grid;grid-template-columns:64px 1fr 78px;align-items:center;gap:12px;margin-top:9px;font-size:12.5px;color:var(--muted);}
+  .bar__track{height:12px;border-radius:999px;background:rgba(255,255,255,.05);overflow:hidden;}
+  .bar__fill{display:block;height:100%;border-radius:999px;background:#5b6070;}
+  .bar__fill--after{background:var(--pop);}
+  .bar__v{font-family:var(--display);font-weight:700;font-size:15px;color:var(--ink);text-align:right;}
+  .conv{width:100%;height:auto;color:var(--pop);}
+  .conv .src{fill:#151922;stroke:#5b6070;stroke-width:1.2;}
+  .conv .ln{fill:none;stroke:currentColor;stroke-opacity:.35;stroke-width:1.3;}
+  .conv .hub{fill:color-mix(in srgb,currentColor 14%,#11141a);stroke:currentColor;stroke-width:1.6;}
+  .conv text{font-family:var(--body);}
+
+  /* close slide */
+  .page.close{min-height:64vh;}
+  .close .page__inner{text-align:center;}
+  .close h2{font-family:var(--display);font-weight:800;font-size:clamp(28px,4vw,46px);letter-spacing:-.03em;margin-bottom:14px;}
+  .close .lead2{color:#b4b9c4;max-width:56ch;margin:0 auto;}
+  .more{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:30px auto 0;max-width:820px;text-align:left;}
+  .more a{display:flex;flex-direction:column;gap:8px;text-decoration:none;border:1px solid var(--line);border-radius:16px;padding:20px 22px;background:rgba(255,255,255,.025);transition:border-color .2s ease,transform .2s ease;}
+  .more a:hover{border-color:var(--pop);transform:translateY(-3px);}
+  .more .co{font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--pop);}
+  .more .t{font-family:var(--display);font-weight:700;font-size:19px;line-height:1.2;letter-spacing:-.015em;}
+  .more .go{margin-top:auto;font-size:13.5px;font-weight:600;color:#d4d7df;}
+  .actions{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin-top:28px;}
+  .backall{display:inline-flex;align-items:center;gap:9px;font-size:14px;font-weight:600;text-decoration:none;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:11px;padding:12px 18px;transition:border-color .2s ease,color .2s ease,transform .2s ease;}
+  .backall:hover{border-color:var(--pop);color:var(--pop);transform:translateY(-2px);}
+  .close .sig{margin-top:26px;font-size:13px;color:var(--muted);}
+
+  @keyframes bob{0%,100%{transform:translateY(0);}50%{transform:translateY(5px);}}
+  @media (prefers-reduced-motion: no-preference){
+    .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease;}
+    .reveal.in{opacity:1;transform:none;}
+    .cue .ar{animation:bob 1.8s ease-in-out infinite;}
+  }
+
+  @media (max-width:900px){
+    html{scroll-behavior:auto;}
+    html,body{overscroll-behavior:none;}
+    *{-webkit-backdrop-filter:none !important;backdrop-filter:none !important;}
+    .rail{display:none !important;}
+    .home,.tag{background:rgba(19,22,28,.92);}
+    .tag{display:none;}
+    .topbar{padding:14px 15px;}
+    .page,.page.cover{min-height:0;padding:84px 22px 60px;align-items:flex-start;}
+    .page.cover{padding-top:96px;}
+    .page__glow{display:none;}
+    .cue{display:none !important;}
+    .twocol,.split,.more{grid-template-columns:1fr;}
+    .stat{flex:1 1 100%;}
+    .bar__row{grid-template-columns:52px 1fr 64px;}
+    .cover .meta-row{flex-direction:column;gap:6px;}
+    .cover .meta-row .sep{display:none;}
+  }
+</style>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="topbar">
+  <a class="home" href="../index.html#work"><span class="ar" aria-hidden="true">&#8592;</span> Khaled Barbar</a>
+  <span class="tag">Case study &middot; Oxabox</span>
+</div>
+
+<!-- right-side dot rail, built by JS from every .page[data-label] -->
+<nav class="rail" aria-label="Case study sections"></nav>
+
+<main id="main">
+
+<!-- ===================== COVER ===================== -->
+<section class="page cover" id="cover" data-label="Cover" aria-labelledby="cover-h">
+  <div class="cover__bg" aria-hidden="true"></div>
+  <div class="page__glow" aria-hidden="true"></div>
+  <div class="page__inner">
+    <p class="eyebrow reveal">Oxabox &middot; Case study</p>
+    <h1 class="reveal" id="cover-h">Eleven sources, one WHMCS operation</h1>
+    <p class="lead reveal">As Operations Manager at Oxabox, I centralized WHMCS operations that were spread across 11 different sources, saving approximately 10 hours of work every week.</p>
+    <div class="meta-row reveal">
+      <span>Role: <b>Operations Manager</b></span>
+      <span class="sep" aria-hidden="true"></span>
+      <span>Focus: <b>WHMCS, process standardization, system integration</b></span>
+      <span class="sep" aria-hidden="true"></span>
+      <span>When: <b>Mar 2021 &ndash; Sep 2021</b></span>
+    </div>
+    <div class="stats reveal">
+      <div class="stat"><b>11 &#8594; 1</b><span>Sources brought into one WHMCS operation</span></div>
+      <div class="stat"><b>~10 h</b><span>Work saved per week</span></div>
+    </div>
+  </div>
+  <div class="cue" aria-hidden="true"><span>Scroll</span><span class="ar">&#8595;</span></div>
+</section>
+
+<!-- ===================== CONTEXT ===================== -->
+<section class="page" id="context" data-label="Context" aria-labelledby="context-h">
+  <div class="page__glow" aria-hidden="true"></div>
+  <div class="page__inner">
+    <p class="idx reveal"><span class="bar" aria-hidden="true"></span> Business context</p>
+    <h2 class="slide-h reveal" id="context-h">Operations spread across many places</h2>
+    <p class="body reveal">WHMCS is a platform hosting businesses use to manage customers, billing and support. When I joined Oxabox as Operations Manager, its WHMCS operations were spread across <b>11 different sources</b>.</p>
+    <p class="body reveal">In practice, that meant the same kind of operational work had to be handled in several places instead of one.</p>
+  </div>
+</section>
+
+<!-- ===================== CHALLENGE ===================== -->
+<section class="page" id="challenge" data-label="Challenge" aria-labelledby="challenge-h">
+  <div class="page__glow" aria-hidden="true"></div>
+  <div class="page__inner">
+    <p class="idx reveal"><span class="bar" aria-hidden="true"></span> The challenge</p>
+    <h2 class="slide-h reveal" id="challenge-h">The hidden cost of fragmentation</h2>
+    <p class="body reveal">Every additional source means one more place to check, update and keep consistent. Work gets repeated, processes drift apart, and nobody has a single, reliable view of operations.</p>
+    <p class="body reveal">That cost doesn&rsquo;t show up on an invoice. It shows up every week in people&rsquo;s time.</p>
+    <p class="pullquote reveal">The goal: one operation, run one way, in one place.</p>
+  </div>
+</section>
+
+<!-- ===================== MY ROLE ===================== -->
+<section class="page" id="role" data-label="My role" aria-labelledby="role-h">
+  <div class="page__glow" aria-hidden="true"></div>
+  <div class="page__inner">
+    <p class="idx reveal"><span class="bar" aria-hidden="true"></span> My responsibility</p>
+    <h2 class="slide-h reveal" id="role-h">What I owned</h2>
+    <div class="split reveal">
+      <div class="split__col split__col--me">
+        <h3 class="split__k">My responsibility</h3>
+        <ul class="pts">
+          <li>Owning the centralization of WHMCS operations as <b>Operations Manager</b>.</li>
+          <li>Defining <b>one standard way of working</b> for day-to-day operations.</li>
+          <li>Bringing the <b>11 sources</b> together into a single WHMCS operation.</li>
+        </ul>
+      </div>
+      <div class="split__col">
+        <h3 class="split__k">Around me</h3>
+        <ul class="pts">
+          <li>The colleagues who relied on these systems every day, whose adoption of the new process is what made the change last.</li>
+          <li>Details of Oxabox&rsquo;s internal systems and customers are intentionally not described here.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== APPROACH ===================== -->
+<section class="page" id="approach" data-label="Approach" aria-labelledby="approach-h">
+  <div class="page__glow" aria-hidden="true"></div>
+  <div class="page__inner">
+    <p class="idx reveal"><span class="bar" aria-hidden="true"></span> My approach</p>
+    <h2 class="slide-h reveal" id="approach-h">Map, standardize, centralize</h2>
+    <div class="twocol">
+      <div>
+        <p class="body reveal">The work came down to three steps: understand how each source was being used, agree on one standard process, and then bring operations together in one place.</p>
+        <p class="body reveal">The aim was for the improvement to come from simplification, not from asking people to put in extra effort.</p>
+      </div>
+      <div class="reveal">
+        <svg class="conv" viewBox="0 0 420 300" role="img" aria-labelledby="conv-t">
+          <title id="conv-t">Eleven separate sources converging into one central WHMCS operation.</title>
+          <path class="ln" d="M44 22.0C170 22.0 200 150 300 150"/>
+          <path class="ln" d="M44 46.0C170 46.0 200 150 300 150"/>
+          <path class="ln" d="M44 70.0C170 70.0 200 150 300 150"/>
+          <path class="ln" d="M44 94.0C170 94.0 200 150 300 150"/>
+          <path class="ln" d="M44 118.0C170 118.0 200 150 300 150"/>
+          <path class="ln" d="M44 142.0C170 142.0 200 150 300 150"/>
+          <path class="ln" d="M44 166.0C170 166.0 200 150 300 150"/>
+          <path class="ln" d="M44 190.0C170 190.0 200 150 300 150"/>
+          <path class="ln" d="M44 214.0C170 214.0 200 150 300 150"/>
+          <path class="ln" d="M44 238.0C170 238.0 200 150 300 150"/>
+          <path class="ln" d="M44 262.0C170 262.0 200 150 300 150"/>
+          <circle class="src" cx="36" cy="22.0" r="8"/>
+          <circle class="src" cx="36" cy="46.0" r="8"/>
+          <circle class="src" cx="36" cy="70.0" r="8"/>
+          <circle class="src" cx="36" cy="94.0" r="8"/>
+          <circle class="src" cx="36" cy="118.0" r="8"/>
+          <circle class="src" cx="36" cy="142.0" r="8"/>
+          <circle class="src" cx="36" cy="166.0" r="8"/>
+          <circle class="src" cx="36" cy="190.0" r="8"/>
+          <circle class="src" cx="36" cy="214.0" r="8"/>
+          <circle class="src" cx="36" cy="238.0" r="8"/>
+          <circle class="src" cx="36" cy="262.0" r="8"/>
+          <circle class="hub" cx="340" cy="150" r="52"/>
+          <text x="340" y="146" text-anchor="middle" fill="#f3f4f7" font-size="15" font-weight="700" letter-spacing="1.5">WHMCS</text>
+          <text x="340" y="166" text-anchor="middle" fill="#9fb3c0" font-size="11" letter-spacing="1">one operation</text>
+          <text x="10" y="296" fill="#9498a3" font-size="11" letter-spacing="1">11 SOURCES</text>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ACTIONS ===================== -->
+<section class="page" id="actions" data-label="Actions" aria-labelledby="actions-h">
+  <div class="page__glow" aria-hidden="true"></div>
+  <div class="page__inner">
+    <p class="idx reveal"><span class="bar" aria-hidden="true"></span> Operational actions</p>
+    <h2 class="slide-h reveal" id="actions-h">What I did</h2>
+    <ul class="pts reveal">
+      <li><b>Centralized WHMCS operations</b> from 11 different sources into one.</li>
+      <li><b>Standardized the process</b> so day-to-day operations followed one consistent approach.</li>
+      <li><b>Integrated the systems</b> so operational work no longer had to be repeated in several places.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===================== COLLABORATION ===================== -->
+<section class="page" id="collaboration" data-label="Collaboration" aria-labelledby="collaboration-h">
+  <div class="page__glow" aria-hidden="true"></div>
+  <div class="page__inner">
+    <p class="idx reveal"><span class="bar" aria-hidden="true"></span> Making it stick</p>
+    <h2 class="slide-h reveal" id="collaboration-h">A process people actually use</h2>
+    <p class="body reveal">A centralized system only helps if people use it the same way. Standardizing the process was as much about agreeing on how the work is done as it was about the tooling, so the change would hold after it was introduced.</p>
+  </div>
+</section>
+
+<!-- ===================== OUTCOMES ===================== -->
+<section class="page" id="outcomes" data-label="Outcomes" aria-labelledby="outcomes-h">
+  <div class="page__glow" aria-hidden="true"></div>
+  <div class="page__inner">
+    <p class="idx reveal"><span class="bar" aria-hidden="true"></span> Measurable outcome</p>
+    <h2 class="slide-h reveal" id="outcomes-h">What changed</h2>
+    <div class="stats reveal">
+      <div class="stat"><b>~10 h</b><span>Work saved per week</span></div>
+      <div class="stat"><b>11 &#8594; 1</b><span>Sources centralized into one WHMCS operation</span></div>
+    </div>
+    <p class="body reveal">Centralizing WHMCS operations saved approximately <b>10 hours of work per week</b>: time returned to the team every week, and an operation that is simpler to run, check and improve.</p>
+  </div>
+</section>
+
+<!-- ===================== WHAT IT SHOWS ===================== -->
+<section class="page" id="demonstrates" data-label="What it shows" aria-labelledby="demonstrates-h">
+  <div class="page__glow" aria-hidden="true"></div>
+  <div class="page__inner">
+    <p class="idx reveal"><span class="bar" aria-hidden="true"></span> What this demonstrates</p>
+    <h2 class="slide-h reveal" id="demonstrates-h">What this says about how I work</h2>
+    <ul class="pts reveal">
+      <li><b>Operational efficiency:</b> measurable time saved through simplification.</li>
+      <li><b>Process standardization</b> that gives a team one clear way of working.</li>
+      <li><b>System integration</b> on a core platform for hosting businesses.</li>
+      <li><b>Operations thinking</b> that complements my technical support background.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===================== MORE / CLOSE ===================== -->
+<section class="page close" id="more" data-label="More" aria-labelledby="more-h">
+  <div class="page__glow" aria-hidden="true"></div>
+  <div class="page__inner">
+    <h2 class="reveal" id="more-h">More case studies</h2>
+    <p class="lead2 reveal">Two more stories from my career, or head back to the full portfolio.</p>
+    <div class="more reveal">
+      <a href="kinsta-customer-experience.html">
+        <span class="co">Kinsta &middot; 2022&ndash;2025</span>
+        <span class="t">Where infrastructure meets customer experience</span>
+        <span class="go">Read the case study <span aria-hidden="true">&#8594;</span></span>
+      </a>
+      <a href="whc-support-operations.html">
+        <span class="co">WHC &middot; 2017&ndash;2021</span>
+        <span class="t">Leading a support organization through growth</span>
+        <span class="go">Read the case study <span aria-hidden="true">&#8594;</span></span>
+      </a>
+    </div>
+    <div class="actions reveal">
+      <a class="backall" href="../index.html"><span aria-hidden="true">&#8592;</span> Back to the portfolio</a>
+      <a class="backall" href="https://www.linkedin.com/in/kh-barbar/" target="_blank" rel="noopener">Connect on LinkedIn <span aria-hidden="true">&#8599;</span><span class="sr-only"> (opens in a new tab)</span></a>
+    </div>
+    <p class="sig reveal">Customer names, internal systems and other confidential details are intentionally left out of this case study.</p>
+  </div>
+</section>
+
+</main>
+
+<script>
+  /* reveal-on-scroll */
+  var io = new IntersectionObserver(function(es){
+    es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, {threshold:.08});
+  document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+
+  /* build the right-side dot rail from every .page[data-label] */
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var rail = document.querySelector('.rail');
+  var slides = [].slice.call(document.querySelectorAll('.page[data-label]'));
+  var dots = [];
+  slides.forEach(function(sec, i){
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.setAttribute('data-label', sec.getAttribute('data-label'));
+    b.setAttribute('aria-label', 'Go to ' + sec.getAttribute('data-label'));
+    if(i === 0) b.setAttribute('aria-current', 'true');
+    b.addEventListener('click', function(){ sec.scrollIntoView({behavior: reduce ? 'auto' : 'smooth'}); });
+    rail.appendChild(b);
+    dots.push(b);
+  });
+  /* active slide = the one crossing the middle of the viewport (works for any slide height) */
+  var spy = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){
+        var idx = slides.indexOf(e.target);
+        dots.forEach(function(d){ d.removeAttribute('aria-current'); });
+        if(dots[idx]) dots[idx].setAttribute('aria-current', 'true');
+      }
+    });
+  }, {rootMargin:'-45% 0px -50% 0px'});
+  slides.forEach(function(s){ spy.observe(s); });
+</script>
+
+<!-- Jig Studio (https://github.com/mullinsben/jig-studio): does nothing until someone adds ?jig to the URL. Then the page becomes measurable: nudge crops, type, buttons and spacing within the site's own scales, audit accessibility, copy a patch for your AI. -->
+<script>if(location.search.indexOf('jig')>-1){var j=document.createElement('script');j.src='https://cdn.jsdelivr.net/gh/mullinsben/jig-studio@v0.1.1/jig.js';document.body.appendChild(j);}</script>
+
+</body>
+</html>

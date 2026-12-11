@@ -1,0 +1,10 @@
+{
+  "name": "khaled-barbar-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Khaled Barbar's professional portfolio: static HTML, CSS and JavaScript with no build step and no dependencies.",
+  "license": "MIT",
+  "scripts": {
+    "build": "echo \"Static site: no build step. Publish the repository root.\""
+  }
+}

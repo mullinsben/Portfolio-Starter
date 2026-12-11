@@ -1,62 +1,116 @@
 <!doctype html>
 <!--
-  ╔══════════════════════════════════════════════════════════════════════╗
-  ║  EM-DASH FOLIO — a free, open-source portfolio template               ║
-  ║  Single-page scroller + essay / lab / gated-case-study sub-pages.     ║
-  ║                                                                      ║
-  ║  TO MAKE IT YOURS:                                                    ║
-  ║   1. Find-and-replace  "Your Name"   with your name.                  ║
-  ║   2. Replace the Em-Dash Ipsum copy (the silly em-dash-loving filler) ║
-  ║      with your own words.                                             ║
-  ║   3. Swap the cute-animal placeholders in /assets/aww for real art.   ║
-  ║   4. Update the email + social links (search: data-user / example.com)║
-  ║   5. Drop your analytics snippet where marked in <head>.             ║
-  ║  License: MIT. Credit appreciated, never required. — see README.md   ║
-  ╚══════════════════════════════════════════════════════════════════════╝
+  Khaled Barbar · professional portfolio
+  Built on Portfolio Starter (MIT) by Benjamin Mullins: a single-page scroller
+  plus public case-study pages under /work/. No build step, no framework.
+  Editing this site? Read GIVE-THIS-TO-YOUR-AI.md first.
 -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Your Name — portfolio (Portfolio Starter template)</title>
-<meta name="description" content="An open-source single-page portfolio template — dark, motion-forward, and shamelessly in love with the em-dash. Replace this with your own description.">
-<meta property="og:title" content="Your Name — portfolio">
-<meta property="og:description" content="An open-source single-page portfolio template — dark, motion-forward, and shamelessly in love with the em-dash.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://example.com/">
-<meta property="og:image" content="https://example.com/assets/og/home.jpg">
-<link rel="canonical" href="https://example.com/">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://example.com/assets/og/home.jpg">
+<script>document.documentElement.className += ' js';</script>
+<title>Khaled Barbar · Technical Support, Hosting Infrastructure &amp; Customer Experience</title>
+<meta name="description" content="Khaled Barbar: technical support and customer success professional with 10+ years across managed WordPress hosting, Linux and web infrastructure, databases, technical operations and team leadership. Based in Lévis, Québec; open to remote and hybrid roles across Canada.">
+<meta property="og:title" content="Khaled Barbar · Technical support, infrastructure and customer experience">
+<meta property="og:description" content="Technical Support &amp; Customer Success, Cloud &amp; Hosting Infrastructure, Technical Operations &amp; Team Leadership. Based in Lévis, Québec; open to remote and hybrid roles across Canada.">
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="Khaled Barbar">
+<meta property="profile:first_name" content="Khaled">
+<meta property="profile:last_name" content="Barbar">
+<meta name="twitter:card" content="summary">
+<!-- Domain-dependent tags (canonical, og:url, og:image, twitter:image) are left out until the
+     public site URL is confirmed. See DEPLOYMENT-NOTES.md; share image ready at /assets/og/home.jpg. -->
 
 <!-- ===== Analytics =====
      Left intentionally blank. Drop your own snippet here (GA4, Plausible,
-     Fathom, etc.). If you use GA4, paste the gtag.js snippet and remember to
-     allow googletagmanager.com in any Content-Security-Policy you add. -->
+     Fathom, etc.), and on every other page at the same marker. -->
 
-<!-- ===== Structured data (JSON-LD) — edit the placeholders, then keep it ===== -->
+<!-- ===== Structured data (JSON-LD) ===== -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@type": "ProfilePage",
+      "@id": "/#profile",
+      "name": "Khaled Barbar · Professional portfolio",
+      "inLanguage": "en",
+      "mainEntity": { "@id": "/#person" },
+      "isPartOf": { "@id": "/#website" }
+    },
+    {
       "@type": "Person",
-      "@id": "https://example.com/#person",
-      "name": "Your Name",
-      "url": "https://example.com",
-      "jobTitle": "What you do",
-      "description": "One or two sentences about you. Em-dashes optional — but encouraged.",
+      "@id": "/#person",
+      "name": "Khaled Barbar",
+      "givenName": "Khaled",
+      "familyName": "Barbar",
+      "jobTitle": "Level 2 Technical Support & Customer Success",
+      "description": "Technical support and customer success professional with 10+ years of experience across managed WordPress hosting, Linux and web infrastructure, databases, enterprise application support, technical operations and team leadership.",
+      "worksFor": { "@type": "Organization", "name": "Decide4Action" },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Lévis",
+        "addressRegion": "QC",
+        "addressCountry": "CA"
+      },
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "Iset'Com",
+        "address": { "@type": "PostalAddress", "addressCountry": "TN" }
+      },
+      "hasCredential": [
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "Project Management Professional (PMP)",
+          "credentialCategory": "certification",
+          "url": "https://drive.google.com/file/d/1LPIuTXQ5RrILCmsAYS2jE7r4Vl-wpEIS/view"
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "Bachelor of Science in Telecommunications Engineering",
+          "credentialCategory": "degree",
+          "recognizedBy": { "@type": "CollegeOrUniversity", "name": "Iset'Com" }
+        }
+      ],
+      "knowsLanguage": [
+        { "@type": "Language", "name": "English", "alternateName": "en" },
+        { "@type": "Language", "name": "French", "alternateName": "fr" },
+        { "@type": "Language", "name": "Arabic", "alternateName": "ar" },
+        { "@type": "Language", "name": "Italian", "alternateName": "it" }
+      ],
+      "knowsAbout": [
+        "Technical support",
+        "Customer success",
+        "Managed WordPress hosting",
+        "Linux",
+        "Nginx",
+        "DNS",
+        "Cloudflare",
+        "SSL",
+        "Google Cloud Platform",
+        "MariaDB",
+        "Microsoft SQL Server",
+        "Windows Server",
+        "IIS",
+        "PowerShell",
+        "API troubleshooting",
+        "WHMCS",
+        "Root-cause analysis",
+        "Team leadership",
+        "Knowledge management",
+        "Process improvement"
+      ],
       "sameAs": [
-        "https://www.linkedin.com/in/your-handle/"
+        "https://www.linkedin.com/in/kh-barbar/"
       ]
     },
     {
       "@type": "WebSite",
-      "@id": "https://example.com/#website",
-      "url": "https://example.com",
-      "name": "Your Name",
+      "@id": "/#website",
+      "name": "Khaled Barbar",
       "inLanguage": "en",
-      "publisher": { "@id": "https://example.com/#person" }
+      "publisher": { "@id": "/#person" }
     }
   ]
 }
@@ -64,7 +118,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
 
 <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
 
@@ -75,21 +129,21 @@
     --ink:#f3f4f7;
     --muted:#9498a3;
     --line:#262833;
-    --accent:#3f6fff;
-    --pop:#3f6fff;
+    --accent:#5b84ff;
+    --pop:#5b84ff;
     transition:--pop .6s ease;
     --nav-w:262px;
     --display:"Archivo","Helvetica Neue",Arial,sans-serif;
     --body:"Inter","Helvetica Neue",Arial,sans-serif;
   }
-  @property --pop{syntax:"<color>";inherits:true;initial-value:#3f6fff;}
+  @property --pop{syntax:"<color>";inherits:true;initial-value:#5b84ff;}
   *{box-sizing:border-box;margin:0;padding:0;}
   html{scroll-behavior:smooth;overflow-x:clip;}
   body{
     background-color:var(--scene,var(--bg));
     background-image:
-      radial-gradient(46% 40% at 9% 13%,rgba(63,111,255,.10),transparent 72%),
-      radial-gradient(44% 40% at 93% 90%,rgba(63,111,255,.07),transparent 72%);
+      radial-gradient(46% 40% at 9% 13%,rgba(91,132,255,.10),transparent 72%),
+      radial-gradient(44% 40% at 93% 90%,rgba(91,132,255,.07),transparent 72%);
     background-attachment:fixed;
     color:var(--ink);
     font-family:var(--body);line-height:1.6;overflow-x:clip;
@@ -97,6 +151,7 @@
     transition:background-color .8s ease;
   }
   a{color:inherit;}
+  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;}
 
   /* ---- accessibility: skip link + focus ---- */
   .skip{
@@ -106,7 +161,7 @@
     transition:top .18s ease;
   }
   .skip:focus{top:12px;}
-  a:focus-visible,button:focus-visible{
+  a:focus-visible,button:focus-visible,summary:focus-visible{
     outline:3px solid var(--pop);outline-offset:3px;
   }
 
@@ -143,8 +198,8 @@
   .roll__item{flex:none;}
   .roll--status{flex:1;height:54px;}
   .roll--status .roll__item{height:54px;font-size:12px;line-height:1.45;color:var(--muted);}
-  .roll--word{display:inline-block;vertical-align:top;height:1.04em;}
-  .roll--word .roll__item{height:1.04em;line-height:1.04;white-space:nowrap;color:var(--pop);}
+  .roll--word{display:inline-block;vertical-align:top;height:1.06em;}
+  .roll--word .roll__item{height:1.06em;line-height:1.06;white-space:nowrap;color:var(--pop);}
   .nav{margin-top:16px;display:flex;flex-direction:column;gap:2px;}
   .nav a{
     display:flex;align-items:center;gap:10px;
@@ -164,7 +219,6 @@
     flex:none;transition:background .2s ease;
   }
   .nav a[aria-current] .led{background:var(--pop);}
-  .nav .ext{margin-left:auto;font-size:12px;color:var(--muted);}
   .sidebar .foot{margin-top:20px;padding:18px 12px 0;border-top:1px solid rgba(255,255,255,.08);}
   .sidebar .foot a{
     text-decoration:none;font-size:14px;color:var(--ink);
@@ -182,50 +236,75 @@
     color:var(--pop);font-weight:600;
   }
 
-  /* ---- hero : large image flush right ---- */
+  /* ---- hero: headline left, abstract infrastructure diagram right ---- */
   .hero{
     position:relative;margin-left:calc(-1 * var(--nav-w));width:100vw;
     min-height:100vh;min-height:100lvh;display:flex;align-items:flex-start;
-    padding:0;overflow:hidden;background:#000;
+    padding:0;overflow:hidden;
+    background:
+      radial-gradient(60% 55% at 78% 42%,color-mix(in srgb,var(--pop) 14%,transparent),transparent 70%),
+      #050608;
     border-bottom:1px solid var(--line);
   }
-  .hero__img{
-    position:absolute;top:-37%;right:-24%;
-    height:158%;width:auto;aspect-ratio:1/1;z-index:0;object-fit:cover;object-position:center;
-    -webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 30%);
-    mask-image:linear-gradient(90deg,transparent 0%,#000 30%);
+  .hero__art{
+    position:absolute;z-index:0;top:50%;right:2%;
+    width:min(46vw,640px);height:auto;margin-top:calc(min(46vw,640px) * -0.6);
+    color:var(--pop);opacity:.9;pointer-events:none;
     will-change:transform;
   }
-  /* contrast scrim: darken the left (where the headline sits) + the bottom,
-     while keeping the image subject on the right readable. Works over light art. */
+  .hero__art .ln{fill:none;stroke:currentColor;stroke-opacity:.34;stroke-width:1.4;}
+  .hero__art .flow{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-dasharray:6 22;stroke-opacity:.9;}
+  .hero__art .probe{fill:none;stroke:#e6e8ee;stroke-opacity:.38;stroke-width:1.2;stroke-dasharray:3 6;}
+  .hero__art .node{fill:#11131a;stroke:currentColor;stroke-opacity:.55;stroke-width:1.3;}
+  .hero__art .node--hot{stroke-opacity:1;}
+  .hero__art .lbl{fill:#c9cdd6;font:600 11px var(--body);letter-spacing:.16em;text-transform:uppercase;}
+  .hero__art .sub{fill:#7d828e;font:500 10px var(--body);letter-spacing:.08em;}
+  .hero__art .halo{fill:currentColor;opacity:.16;}
+  .hero__art .grid{stroke:#ffffff;stroke-opacity:.045;stroke-width:1;}
   .hero__scrim{
-    position:absolute;inset:0;z-index:1;
+    position:absolute;inset:0;z-index:1;pointer-events:none;
     background:
-      linear-gradient(90deg,rgba(0,0,0,.82) 0%,rgba(0,0,0,.55) 34%,rgba(0,0,0,.12) 62%,rgba(0,0,0,0) 80%),
-      linear-gradient(0deg,rgba(0,0,0,.55) 0%,rgba(0,0,0,0) 30%);
+      linear-gradient(90deg,rgba(5,6,8,.92) 0%,rgba(5,6,8,.72) 38%,rgba(5,6,8,.1) 62%,rgba(5,6,8,0) 80%),
+      linear-gradient(0deg,rgba(5,6,8,.6) 0%,rgba(5,6,8,0) 28%);
   }
   .hero .inner{
     position:relative;z-index:2;max-width:none;margin:0;width:100%;
-    padding-top:clamp(96px,19vh,220px);
+    padding-top:clamp(92px,15vh,170px);padding-bottom:96px;
     padding-left:calc(var(--nav-w) + 16px);padding-right:56px;
   }
-  .hero .eyebrow{margin-bottom:24px;}
+  .hero .eyebrow{margin-bottom:22px;}
   h1{
     font-family:var(--display);font-weight:800;
-    font-size:clamp(38px,6vw,80px);line-height:1.04;letter-spacing:-.035em;
+    font-size:clamp(36px,4.9vw,70px);line-height:1.06;letter-spacing:-.035em;
     text-shadow:0 2px 24px rgba(0,0,0,.55),0 1px 3px rgba(0,0,0,.5);
+    max-width:15ch;
   }
   h1 .line{display:block;}
   h1 .word{display:inline-block;}
-  /* fill-in-the-blank placeholders in the headline — swap "thing" + the blank */
-  h1 .fill{border-bottom:4px dashed color-mix(in srgb,var(--pop) 55%,transparent);padding-bottom:.02em;}
-  h1 .fill.blank{display:inline-block;min-width:2.6ch;}
   br.mb{display:none;}
   .hero-sub{
-    margin-top:28px;font-size:clamp(17px,1.8vw,22px);
-    color:#e6e8ee;max-width:42ch;
+    margin-top:26px;font-size:clamp(17px,1.55vw,20px);line-height:1.6;
+    color:#e6e8ee;max-width:54ch;
     text-shadow:0 1px 12px rgba(0,0,0,.6),0 1px 2px rgba(0,0,0,.5);
   }
+  .hero-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px;}
+  .btn{
+    display:inline-flex;align-items:center;gap:9px;
+    padding:13px 20px;border-radius:12px;
+    font-size:15px;font-weight:600;text-decoration:none;color:var(--ink);
+    background:rgba(18,19,25,.66);border:1px solid #333645;
+    transition:border-color .2s ease,color .2s ease,transform .2s ease,background .2s ease;
+  }
+  .btn:hover{border-color:var(--pop);color:var(--pop);transform:translateY(-2px);}
+  .btn--primary{background:var(--pop);border-color:var(--pop);color:#07090f;}
+  .btn--primary:hover{color:#07090f;background:color-mix(in srgb,var(--pop) 86%,#fff);}
+  .btn .ar{font-size:13px;}
+  .hero-facts{
+    list-style:none;display:flex;flex-wrap:wrap;gap:14px 34px;margin-top:40px;
+    font-size:13.5px;color:var(--muted);max-width:820px;
+  }
+  .hero-facts li{display:flex;flex-direction:column;gap:2px;}
+  .hero-facts b{font-family:var(--display);font-weight:700;font-size:18px;color:var(--ink);letter-spacing:-.01em;}
   .scrollcue{
     position:absolute;z-index:2;bottom:34px;
     left:calc(var(--nav-w) + 16px);
@@ -237,52 +316,65 @@
   /* ---- section heading ---- */
   .sec-head{
     display:flex;justify-content:space-between;align-items:flex-end;
-    gap:24px;margin-bottom:36px;
+    gap:24px;margin-bottom:36px;flex-wrap:wrap;
   }
   .sec-head .eyebrow{margin-bottom:15px;}
   .sec-title{
     font-family:var(--display);font-weight:800;
-    font-size:clamp(40px,6.4vw,88px);letter-spacing:-.03em;
+    font-size:clamp(40px,6vw,82px);letter-spacing:-.03em;
     line-height:1;color:var(--ink);
   }
-  .seeall{
-    text-decoration:none;font-size:14px;color:var(--muted);white-space:nowrap;
-    transition:color .18s ease;
+  .sec-intro{font-size:clamp(16px,1.5vw,18px);color:#c3c7d0;max-width:62ch;margin:-12px 0 30px;}
+  h3.sub-h{
+    font-family:var(--display);font-weight:700;font-size:clamp(22px,2.2vw,28px);
+    letter-spacing:-.02em;line-height:1.15;margin:56px 0 18px;
   }
-  .seeall:hover{color:var(--pop);}
 
   /* ---- generic blocks ---- */
-  .bio{font-size:clamp(17px,1.65vw,20px);line-height:1.65;max-width:64ch;margin:0 0 1.4em 0;}
+  .bio{font-size:clamp(17px,1.6vw,19px);line-height:1.68;max-width:66ch;margin:0 0 1.3em 0;color:#e1e4ea;}
   .bio:last-of-type{margin-bottom:0;}
   .bio .hl{color:var(--pop);}
-  .bio a{
+  .bio a,.inline-link{
     color:var(--pop);text-decoration:none;
     border-bottom:1px solid color-mix(in srgb,var(--pop) 45%,transparent);
     transition:border-color .18s ease;
   }
-  .bio a:hover{border-color:var(--pop);}
+  .bio a:hover,.inline-link:hover{border-color:var(--pop);}
 
-  /* card grid (essays + lab) */
+  /* about: facts + credentials */
+  .facts{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:44px;}
+  .fact{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 20px;}
+  .fact dt{font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--pop);font-weight:600;}
+  .fact dd{margin-top:8px;font-size:15px;line-height:1.5;color:var(--ink);}
+  .fact dd span{display:block;color:var(--muted);font-size:13.5px;}
+  .creds{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;}
+  .cred{
+    display:flex;flex-direction:column;gap:8px;
+    border:1px solid var(--line);border-radius:14px;padding:20px 22px;
+    background:linear-gradient(160deg,rgba(255,255,255,.035),rgba(255,255,255,0) 60%);
+  }
+  .cred__k{font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:600;}
+  .cred h4{font-family:var(--display);font-weight:700;font-size:18px;line-height:1.25;letter-spacing:-.01em;}
+  .cred p{font-size:14px;color:#c3c7d0;line-height:1.5;}
+  .cred a{margin-top:auto;padding-top:6px;font-size:14px;font-weight:600;color:var(--pop);text-decoration:none;}
+  .cred a:hover{text-decoration:underline;text-underline-offset:3px;}
+
+  /* card grid (how i work) */
   .cards{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;}
   .card{
     background:var(--panel);border:1px solid var(--line);border-radius:14px;
-    padding:24px;text-decoration:none;display:flex;flex-direction:column;
-    min-height:214px;transition:transform .22s ease,border-color .22s ease;
+    padding:24px;display:flex;flex-direction:column;
+    transition:transform .22s ease,border-color .22s ease;
   }
-  .card:hover{transform:translateY(-5px);border-color:#3a3d4a;}
-  .card .meta{font-size:12px;color:var(--muted);letter-spacing:.04em;text-transform:uppercase;}
-  .card .meta--pop{color:var(--pop);}
+  .card:hover{transform:translateY(-4px);border-color:color-mix(in srgb,var(--pop) 45%,var(--line));}
+  .card .meta{font-size:12px;color:var(--pop);letter-spacing:.14em;text-transform:uppercase;font-weight:600;}
   .card h3{
     font-family:var(--display);font-weight:700;font-size:21px;
     line-height:1.18;letter-spacing:-.01em;margin-top:12px;
   }
-  .card .desc{font-size:13.5px;line-height:1.46;color:var(--muted);margin-top:11px;max-width:42ch;}
-  .card .go{margin-top:auto;font-size:14px;color:var(--pop);font-weight:600;padding-top:14px;}
-  .card .go .ar{display:inline-block;transition:transform .22s ease;}
-  .card:hover .go .ar{transform:translateX(6px);}
-  .card--invite{min-height:0;}
+  .card .desc{font-size:14.5px;line-height:1.55;color:#b4b9c4;margin-top:11px;}
 
-  /* resume link in section head */
+  /* resume link in section head (shown only when the PDF exists) */
   .resume-link{
     display:inline-flex;align-items:center;gap:9px;white-space:nowrap;
     font-size:14px;font-weight:600;text-decoration:none;color:var(--ink);
@@ -290,15 +382,26 @@
     border-radius:11px;padding:11px 16px;
     transition:border-color .2s ease,color .2s ease,transform .2s ease;
   }
+  .resume-link[hidden]{display:none;}
   .resume-link:hover{border-color:var(--pop);color:var(--pop);transform:translateY(-2px);}
   .resume-link .ic{font-size:15px;}
 
-  /* expanded case entries (public layer) — brand-tinted liquid glass */
-  .cases{display:flex;flex-direction:column;gap:16px;margin-top:16px;}
+  /* experience timeline: brand-tinted liquid-glass entries on a rail */
+  .cases{position:relative;display:flex;flex-direction:column;gap:18px;margin-top:10px;padding-left:34px;}
+  .cases::before{
+    content:"";position:absolute;left:9px;top:14px;bottom:14px;width:2px;border-radius:2px;
+    background:linear-gradient(180deg,var(--pop),color-mix(in srgb,var(--pop) 20%,transparent));
+  }
+  .tl{position:relative;}
+  .tl__dot{
+    position:absolute;left:-31px;top:34px;width:14px;height:14px;border-radius:50%;
+    background:var(--bg);border:3px solid var(--pop);
+  }
+  .tl--now .tl__dot{background:var(--pop);box-shadow:0 0 0 5px color-mix(in srgb,var(--pop) 22%,transparent);}
   .case{
     --glow:var(--pop);
     position:relative;isolation:isolate;overflow:hidden;
-    border:1px solid var(--line);border-radius:16px;padding:30px 32px;
+    border:1px solid var(--line);border-radius:16px;padding:28px 32px;
     background:rgba(18,19,25,.46);
     -webkit-backdrop-filter:blur(22px) saturate(170%);
     backdrop-filter:blur(22px) saturate(170%);
@@ -323,113 +426,182 @@
   .case:hover::before{opacity:.7;transform:translate(-14px,18px);}
   .case__top{
     display:flex;justify-content:space-between;align-items:baseline;
-    gap:20px;flex-wrap:wrap;
+    gap:8px 20px;flex-wrap:wrap;
   }
   .case__co{
     font-family:var(--display);font-weight:800;
-    font-size:clamp(26px,3.4vw,38px);letter-spacing:-.025em;line-height:1;
+    font-size:clamp(26px,3.2vw,36px);letter-spacing:-.025em;line-height:1;
   }
   .case__yr{font-size:14px;color:var(--muted);white-space:nowrap;}
-  .case__role{font-size:15px;color:var(--muted);margin-top:8px;}
+  .case__role{font-size:15.5px;color:#c3c7d0;margin-top:9px;font-weight:500;}
+  .case__stages{list-style:none;margin-top:10px;display:flex;flex-direction:column;gap:4px;font-size:14px;color:var(--muted);}
+  .case__stages b{color:#d9dce3;font-weight:600;}
   .case__hook{
-    font-size:clamp(17px,1.8vw,21px);line-height:1.45;margin-top:18px;
+    font-size:clamp(17px,1.7vw,20px);line-height:1.45;margin-top:18px;
     color:var(--ink);max-width:62ch;
   }
   .case__hook .num{color:var(--glow);font-weight:700;}
-  .case__pts{list-style:none;margin-top:18px;display:flex;flex-direction:column;gap:11px;}
+  .case__pts{list-style:none;margin-top:16px;display:flex;flex-direction:column;gap:10px;}
   .case__pts li{
     position:relative;padding-left:22px;font-size:15px;line-height:1.55;
-    color:#c3c7d0;max-width:70ch;
+    color:#c3c7d0;max-width:72ch;
   }
   .case__pts li::before{
     content:"";position:absolute;left:2px;top:9px;
     width:6px;height:6px;border-radius:50%;background:var(--glow);
   }
   .case__pts b{color:var(--ink);font-weight:600;}
-  .case__earlier{
-    --glow:var(--pop);
-    position:relative;isolation:isolate;overflow:hidden;
-    border:1px solid var(--line);border-radius:16px;padding:24px 32px;
-    display:flex;justify-content:space-between;align-items:baseline;
-    gap:20px;flex-wrap:wrap;
-    box-shadow:0 18px 44px -30px rgba(0,0,0,.7);
-    transition:border-color .26s ease,box-shadow .26s ease,transform .26s ease;
+  .chips{list-style:none;display:flex;flex-wrap:wrap;gap:7px;margin-top:18px;}
+  .chips li{font-size:12.5px;padding:4px 11px;border:1px solid var(--line);border-radius:999px;color:#b4b9c4;background:rgba(255,255,255,.02);}
+  .case__link{
+    display:inline-flex;align-items:center;gap:8px;margin-top:20px;
+    font-size:14px;font-weight:600;color:var(--glow);text-decoration:none;
   }
-  .case__earlier::before{
-    content:"";position:absolute;z-index:-1;pointer-events:none;
-    width:360px;height:360px;border-radius:50%;right:-100px;top:-140px;
-    background:radial-gradient(circle,var(--glow) 0%,transparent 68%);
-    opacity:0;filter:blur(40px);transition:opacity .3s ease,transform .3s ease;
+  .case__link .ar{display:inline-block;transition:transform .2s ease;}
+  .case__link:hover .ar{transform:translateX(5px);}
+  .achv{
+    display:flex;flex-wrap:wrap;align-items:stretch;gap:12px;margin-top:20px;
   }
-  .case__earlier:hover{
-    transform:translateY(-3px);
-    border-color:color-mix(in srgb,var(--glow) 55%,var(--line));
-    box-shadow:
-      0 26px 60px -30px color-mix(in srgb,var(--glow) 65%,transparent),
-      inset 0 0 0 1px color-mix(in srgb,var(--glow) 16%,transparent);
+  .achv__item{
+    flex:1 1 180px;border:1px solid color-mix(in srgb,var(--glow) 40%,var(--line));border-radius:14px;padding:16px 18px;
+    background:color-mix(in srgb,var(--glow) 8%,transparent);
   }
-  .case__earlier:hover::before{opacity:.7;transform:translate(-14px,18px);}
-  .case__earlier .lbl{
-    font-family:var(--display);font-weight:700;font-size:19px;letter-spacing:-.01em;
-  }
-  .case__earlier .desc{font-size:14px;color:var(--muted);max-width:58ch;}
+  .achv__item--muted{border-color:var(--line);background:rgba(255,255,255,.02);}
+  .achv__n{display:block;font-family:var(--display);font-weight:800;font-size:clamp(30px,3.4vw,42px);letter-spacing:-.03em;line-height:1;color:var(--glow);}
+  .achv__item--muted .achv__n{color:#d9dce3;}
+  .achv__l{display:block;margin-top:8px;font-size:13.5px;color:#c3c7d0;line-height:1.4;}
 
-  /* case-study spotlight strip (top of Selected Work) */
-  .csgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:26px;}
+  /* case-study spotlight cards */
+  .csgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;}
   .cscard{
     --glow:var(--pop);
-    display:flex;flex-direction:column;gap:10px;min-height:148px;text-decoration:none;
+    position:relative;isolation:isolate;overflow:hidden;
+    display:flex;flex-direction:column;gap:10px;min-height:300px;text-decoration:none;
     background:rgba(255,255,255,.025);border:1px solid var(--line);border-radius:18px;
-    padding:22px 24px;transition:border-color .2s ease,transform .2s ease,background .2s ease;
+    padding:24px;transition:border-color .2s ease,transform .2s ease,background .2s ease;
+  }
+  .cscard::after{
+    content:"";position:absolute;z-index:-1;right:-60px;top:-60px;width:200px;height:200px;border-radius:50%;
+    background:radial-gradient(circle,color-mix(in srgb,var(--glow) 40%,transparent),transparent 70%);
+    opacity:.5;transition:opacity .25s ease;
   }
   .cscard:hover{border-color:var(--glow);transform:translateY(-3px);background:rgba(255,255,255,.045);}
+  .cscard:hover::after{opacity:.9;}
   .cscard:focus-visible{outline-color:var(--glow);}
   .cscard__co{font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--glow);}
+  .cscard__stat{font-family:var(--display);font-weight:800;font-size:clamp(30px,3vw,40px);letter-spacing:-.03em;line-height:1;color:var(--ink);margin-top:8px;}
+  .cscard__statl{font-size:13px;color:var(--muted);margin-top:-2px;}
   .cscard__t{
-    font-family:var(--display);font-weight:700;font-size:clamp(19px,2vw,24px);
-    letter-spacing:-.02em;line-height:1.12;color:var(--ink);
+    font-family:var(--display);font-weight:700;font-size:clamp(19px,1.8vw,22px);
+    letter-spacing:-.02em;line-height:1.18;color:var(--ink);margin-top:10px;
   }
-  .cscard__d{font-size:13.5px;line-height:1.46;color:var(--muted);max-width:42ch;}
-  .cscard__go{margin-top:auto;display:inline-flex;align-items:center;gap:9px;font-size:13px;font-weight:600;color:var(--muted);}
-  .cscard__go .lock{font-size:11px;opacity:.7;flex:none;}
+  .cscard__d{font-size:14px;line-height:1.5;color:#b4b9c4;}
+  .cscard__go{margin-top:auto;padding-top:10px;display:inline-flex;align-items:center;gap:9px;font-size:14px;font-weight:600;color:#d4d7df;}
   .cscard__go .ar{color:var(--glow);display:inline-block;transition:transform .2s ease;}
-  .cscard:hover .cscard__go{color:#d4d7df;}
   .cscard:hover .cscard__go .ar{transform:translateX(5px);}
-  .csnote{margin-top:18px;line-height:1.6;color:var(--muted);}
-  .csnote a{color:var(--ink);text-decoration:underline;text-underline-offset:3px;transition:color .18s ease;}
-  .csnote a:hover{color:var(--glow);}
 
-  /* personal (external links) */
+  /* ---- technical expertise explorer ---- */
+  .xp-filters[hidden]{display:none;}
+  .xp-filters{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:22px;}
+  .xp-filters__l{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:600;margin-right:6px;}
+  .fchip{
+    font:600 13px var(--body);color:#c3c7d0;cursor:pointer;
+    padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.02);
+    transition:border-color .18s ease,color .18s ease,background .18s ease;
+  }
+  .fchip:hover{border-color:var(--pop);color:var(--ink);}
+  .fchip[aria-pressed="true"]{background:color-mix(in srgb,var(--pop) 18%,transparent);border-color:var(--pop);color:var(--ink);}
+  .xp{display:grid;grid-template-columns:1fr;gap:22px;}
+  .js .xp{grid-template-columns:250px 1fr;align-items:start;}
+  .xp__tabs{display:none;}
+  .js .xp__tabs{
+    display:flex;flex-direction:column;gap:6px;position:sticky;top:24px;
+    padding:10px;border:1px solid var(--line);border-radius:18px;background:rgba(18,19,25,.55);
+  }
+  .xtab{
+    display:flex;align-items:center;justify-content:space-between;gap:10px;text-align:left;
+    font:600 14.5px var(--body);color:#aab0bd;cursor:pointer;
+    padding:12px 14px;border-radius:12px;border:1px solid transparent;background:transparent;
+    transition:color .18s ease,background .18s ease,border-color .18s ease;
+  }
+  .xtab:hover{color:var(--ink);background:rgba(255,255,255,.035);}
+  .xtab[aria-selected="true"]{color:var(--ink);background:color-mix(in srgb,var(--pop) 16%,transparent);border-color:color-mix(in srgb,var(--pop) 50%,transparent);}
+  .xtab__n{font-size:12px;min-width:24px;text-align:center;padding:2px 7px;border-radius:999px;background:rgba(255,255,255,.06);color:#c3c7d0;}
+  .xtab[aria-selected="true"] .xtab__n{background:var(--pop);color:#07090f;}
+  .xtab.is-empty{opacity:.45;}
+  .xp__panel{border:1px solid var(--line);border-radius:18px;padding:26px 26px 28px;background:rgba(18,19,25,.4);}
+  .js .xp__panel:not(.is-active){display:none;}
+  .xp__panel + .xp__panel{margin-top:0;}
+  .xp__head{display:flex;align-items:flex-start;gap:16px;}
+  .xp__ic{flex:none;width:44px;height:44px;border-radius:12px;display:grid;place-items:center;color:var(--pop);background:color-mix(in srgb,var(--pop) 12%,transparent);border:1px solid color-mix(in srgb,var(--pop) 35%,transparent);}
+  .xp__ic svg{width:22px;height:22px;}
+  .xp__panel h3{font-family:var(--display);font-weight:700;font-size:clamp(21px,2vw,26px);letter-spacing:-.02em;line-height:1.15;}
+  .xp__lede{font-size:15px;color:#b4b9c4;margin-top:6px;max-width:62ch;}
+  .xp__skills{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:22px;align-items:start;}
+  .skill{border:1px solid var(--line);border-radius:14px;background:var(--panel);transition:border-color .18s ease;}
+  .skill:hover,.skill[open]{border-color:color-mix(in srgb,var(--pop) 45%,var(--line));}
+  .skill[hidden]{display:none;}
+  .skill summary{
+    list-style:none;cursor:pointer;display:flex;align-items:center;gap:12px;
+    padding:15px 16px;border-radius:14px;
+  }
+  .skill summary::-webkit-details-marker{display:none;}
+  .skill__name{font-family:var(--display);font-weight:600;font-size:16px;letter-spacing:-.005em;}
+  .skill__where{margin-left:auto;font-size:12px;color:var(--muted);text-align:right;}
+  .skill__chev{flex:none;width:9px;height:9px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(45deg) translate(-2px,-2px);transition:transform .2s ease;}
+  .skill[open] .skill__chev{transform:rotate(-135deg) translate(-2px,-2px);border-color:var(--pop);}
+  .skill__body{padding:0 16px 16px;font-size:14.5px;line-height:1.55;color:#c3c7d0;}
+  .skill__eg{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:12px;padding-top:12px;border-top:1px dashed var(--line);font-size:12px;color:var(--muted);}
+  .skill__eg span{padding:3px 9px;border-radius:999px;border:1px solid color-mix(in srgb,var(--pop) 40%,var(--line));color:#d9dce3;}
+  .xp__empty{margin-top:18px;font-size:14px;color:var(--muted);}
+  .xp__note{margin-top:22px;font-size:13.5px;color:var(--muted);max-width:70ch;}
+
+  /* ---- how i work ---- */
+  .thrive{
+    position:relative;isolation:isolate;overflow:hidden;
+    margin-top:18px;border:1px solid var(--line);border-radius:20px;padding:34px 36px;
+    background:linear-gradient(150deg,color-mix(in srgb,var(--pop) 9%,transparent),rgba(18,19,25,.5) 55%);
+  }
+  .thrive__q{font-family:var(--display);font-weight:600;font-size:clamp(19px,2vw,24px);line-height:1.4;letter-spacing:-.01em;max-width:52ch;color:var(--ink);}
+  .thrive ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px 28px;margin-top:26px;}
+  .thrive li{position:relative;padding-left:28px;font-size:15.5px;color:#d9dce3;}
+  .thrive li::before{
+    content:"";position:absolute;left:0;top:5px;width:16px;height:16px;border-radius:50%;
+    background:color-mix(in srgb,var(--pop) 20%,transparent);border:1.5px solid var(--pop);
+  }
+  .thrive li::after{content:"";position:absolute;left:5px;top:9px;width:6px;height:3px;border-left:2px solid var(--pop);border-bottom:2px solid var(--pop);transform:rotate(-45deg);}
+
+  /* ---- beyond work ---- */
+  .beyond{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+  .bcard{border:1px solid var(--line);border-radius:18px;padding:28px;background:var(--panel);}
+  .bcard h3{font-family:var(--display);font-weight:700;font-size:22px;letter-spacing:-.015em;}
+  .bcard p{font-size:15px;color:#c3c7d0;margin-top:10px;line-height:1.6;}
+  .langs{list-style:none;margin-top:18px;display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+  .langs li{border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:2px;}
+  .langs b{font-family:var(--display);font-weight:700;font-size:17px;}
+  .langs span{font-size:13px;color:var(--pop);font-weight:600;}
+  .interests{list-style:none;margin-top:18px;display:flex;flex-direction:column;gap:9px;}
+  .interests li{position:relative;padding-left:22px;font-size:15px;color:#d9dce3;}
+  .interests li::before{content:"";position:absolute;left:2px;top:9px;width:7px;height:7px;border-radius:2px;background:var(--pop);transform:rotate(45deg);}
   .personal-link{
-    display:inline-flex;align-items:center;gap:10px;margin-top:26px;
+    display:inline-flex;align-items:center;gap:10px;margin-top:34px;
     font-family:var(--display);font-weight:600;font-size:clamp(20px,2.2vw,28px);
     letter-spacing:-.02em;text-decoration:none;color:var(--ink);
     border-bottom:2px solid var(--pop);padding-bottom:4px;
     transition:color .18s ease;
   }
   .personal-link:hover{color:var(--pop);}
-  .listen{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px;}
-  .listen a{
-    display:inline-flex;align-items:center;gap:9px;
-    padding:11px 18px;border-radius:999px;
-    background:rgba(18,19,25,.5);
-    -webkit-backdrop-filter:blur(18px) saturate(170%);
-    backdrop-filter:blur(18px) saturate(170%);
-    border:1px solid var(--line);
-    font-size:14px;font-weight:600;color:var(--ink);text-decoration:none;
-    transition:border-color .2s ease,color .2s ease,transform .2s ease;
-  }
-  .listen a:hover{border-color:var(--pop);color:var(--pop);transform:translateY(-2px);}
-  .listen a .ar{font-size:12px;opacity:.7;}
 
-  /* footer */
-  footer{margin-left:var(--nav-w);background:var(--panel);padding:54px 0;border-top:1px solid var(--line);}
+  /* footer / contact */
+  footer{margin-left:var(--nav-w);background:var(--panel);padding:58px 0;border-top:1px solid var(--line);}
   .foot-grid{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;}
   footer .big{
     font-family:var(--display);font-weight:800;
-    font-size:clamp(26px,3vw,40px);letter-spacing:-.02em;line-height:1.08;
+    font-size:clamp(26px,3vw,40px);letter-spacing:-.02em;line-height:1.12;
   }
   footer .big a{color:var(--pop);text-decoration:none;}
+  footer .big a:hover{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px;}
+  footer .lead{margin-top:12px;font-size:15px;color:#b4b9c4;max-width:46ch;}
   footer .meta{font-size:13px;color:var(--muted);text-align:right;}
   footer .meta a{color:var(--ink);}
 
@@ -444,11 +616,25 @@
     h1 .line:nth-child(2) .word{animation-delay:.22s;}
     h1 .line:nth-child(3) .word{animation-delay:.32s;}
     .dot{animation:pulse 2.4s ease-in-out infinite;}
+    .hero__art .flow{animation:flow 2.8s linear infinite;}
+    .hero__art .flow--slow{animation-duration:4.2s;}
+    .hero__art .halo{animation:halo 3.4s ease-in-out infinite;transform-box:fill-box;transform-origin:center;}
   }
   @keyframes rise{to{opacity:1;transform:none;}}
   @keyframes pulse{
-    0%,100%{box-shadow:0 0 0 0 rgba(63,111,255,.5);}
-    50%{box-shadow:0 0 0 7px rgba(63,111,255,0);}
+    0%,100%{box-shadow:0 0 0 0 rgba(91,132,255,.5);}
+    50%{box-shadow:0 0 0 7px rgba(91,132,255,0);}
+  }
+  @keyframes flow{to{stroke-dashoffset:-56;}}
+  @keyframes halo{0%,100%{opacity:.1;transform:scale(.9);}50%{opacity:.26;transform:scale(1.08);}}
+
+  /* ---- mid widths ---- */
+  @media (max-width:1200px) and (min-width:901px){
+    .csgrid{grid-template-columns:1fr 1fr;}
+    .js .xp{grid-template-columns:1fr;}
+    .js .xp__tabs{position:static;flex-direction:row;flex-wrap:wrap;}
+    .xp__skills{grid-template-columns:1fr;}
+    .hero__art{opacity:.2;right:-16%;}
   }
 
   /* ---- responsive: mobile hamburger ---- */
@@ -458,12 +644,11 @@
     html,body{overscroll-behavior:none;}
     /* mobile perf: kill fixed bg + blur (they freeze scroll on some Androids) */
     body{background-attachment:scroll;background-image:none;}
-    .sidebar,.case,.cscard,.listen a,.navtoggle{
+    .sidebar,.case,.cscard,.navtoggle,.btn,.xp__tabs{
       -webkit-backdrop-filter:none !important;backdrop-filter:none !important;
     }
     .sidebar{background:rgba(18,19,25,.94);}
     .case{background:var(--panel);}
-    .listen a{background:var(--panel);}
     .navtoggle{background:rgba(18,19,25,.94);}
 
     .navtoggle{
@@ -471,8 +656,6 @@
       position:fixed;top:16px;left:16px;z-index:120;
       width:46px;height:46px;border:0;border-radius:14px;cursor:pointer;
       background:rgba(18,19,25,.62);
-      -webkit-backdrop-filter:blur(22px) saturate(180%);
-      backdrop-filter:blur(22px) saturate(180%);
       box-shadow:0 16px 36px -18px rgba(0,0,0,.8);
     }
     .bars,.bars::before,.bars::after{
@@ -495,21 +678,40 @@
     .sidebar.open{opacity:1;visibility:visible;pointer-events:auto;transform:translateY(0);}
 
     main,footer{margin-left:0;}
-    .inner{padding:0 24px;}
-    .hero__img{
-      top:-16%;left:0;right:auto;width:100%;height:132%;aspect-ratio:auto;
-      object-fit:cover;object-position:50% 30%;
-      -webkit-mask-image:none;mask-image:none;
+    .inner{padding:0 22px;}
+    section{padding:70px 0;}
+    .hero__art{
+      top:auto;bottom:-40px;right:-90px;margin-top:0;
+      width:430px;opacity:.28;
     }
     .hero__scrim{
-      background:linear-gradient(180deg,rgba(0,0,0,.85) 0%,rgba(0,0,0,.55) 32%,rgba(0,0,0,0) 66%);
+      background:linear-gradient(180deg,rgba(5,6,8,.55) 0%,rgba(5,6,8,.3) 60%,rgba(5,6,8,.75) 100%);
     }
-    .hero .inner{padding-top:clamp(56px,9vh,96px);padding-left:24px;padding-right:24px;}
+    .hero .inner{padding-top:96px;padding-left:22px;padding-right:22px;padding-bottom:80px;}
     br.mb{display:initial;}
-    h1{font-size:clamp(46px,13vw,66px);}
-    .scrollcue{left:24px;}
+    h1{font-size:clamp(34px,10vw,46px);}
+    .hero-ctas .btn{flex:1 1 100%;justify-content:center;}
+    .hero-facts{gap:14px 22px;}
+    .hero-facts li{flex:1 1 40%;}
+    .scrollcue{display:none;}
+    .facts,.creds{grid-template-columns:1fr;}
     .cards{grid-template-columns:1fr;}
     .csgrid{grid-template-columns:1fr;}
+    .cscard{min-height:0;}
+    .cases{padding-left:26px;}
+    .cases::before{left:6px;}
+    .tl__dot{left:-26px;}
+    .case{padding:22px 20px;}
+    .js .xp{grid-template-columns:1fr;}
+    .js .xp__tabs{position:static;flex-direction:row;overflow-x:auto;padding:8px;gap:6px;scrollbar-width:thin;}
+    .xtab{flex:none;white-space:nowrap;}
+    .xp__panel{padding:20px 16px;}
+    .xp__skills{grid-template-columns:1fr;}
+    .thrive{padding:24px 20px;}
+    .thrive ul{grid-template-columns:1fr;}
+    .beyond{grid-template-columns:1fr;}
+    .bcard{padding:22px 20px;}
+    footer .meta{text-align:left;}
   }
 </style>
 </head>
@@ -524,265 +726,625 @@
 <!-- ====== floating, borderless liquid-glass left nav ====== -->
 <nav class="sidebar" id="primary-nav" aria-label="Primary">
   <a class="wordmark" href="#home">
-    <span class="name">Your<br>Name</span>
+    <span class="name">Khaled<br>Barbar</span>
   </a>
   <p class="status">
     <span class="dot" aria-hidden="true"></span>
     <span class="roll roll--status" id="navroll">
       <span class="roll__track">
-        <span class="roll__item">An example status line.</span>
+        <span class="roll__item">Open to remote and hybrid roles across Canada.</span>
         <span class="roll__item" aria-hidden="true"></span><!-- empty on purpose; JS fills it (see the h1 note) -->
       </span>
     </span>
   </p>
 
   <div class="nav">
-    <a href="#who"><span class="led" aria-hidden="true"></span><span>Who</span></a>
-    <a href="#thinking"><span class="led" aria-hidden="true"></span><span>Thinking</span></a>
-    <a href="#lab"><span class="led" aria-hidden="true"></span><span>AI Lab</span></a>
-    <a href="#work"><span class="led" aria-hidden="true"></span><span>Selected Work</span></a>
-    <a href="#personal"><span class="led" aria-hidden="true"></span><span>Personal</span></a>
+    <a href="#about"><span class="led" aria-hidden="true"></span><span>About</span></a>
+    <a href="#experience"><span class="led" aria-hidden="true"></span><span>Experience</span></a>
+    <a href="#work"><span class="led" aria-hidden="true"></span><span>Case Studies</span></a>
+    <a href="#expertise"><span class="led" aria-hidden="true"></span><span>Technical Expertise</span></a>
+    <a href="#how-i-work"><span class="led" aria-hidden="true"></span><span>How I Work</span></a>
+    <a href="#beyond"><span class="led" aria-hidden="true"></span><span>Beyond Work</span></a>
   </div>
 
   <div class="foot">
-    <a class="email" data-user="you" data-domain="example.com" href="#">Contact</a>
-    <p class="tiny">yoursite.com</p>
+    <a href="https://www.linkedin.com/in/kh-barbar/" target="_blank" rel="noopener">Connect on LinkedIn <span aria-hidden="true">&#8599;</span><span class="sr-only"> (opens in a new tab)</span></a>
+    <p class="tiny">L&eacute;vis, Qu&eacute;bec &middot; Canada</p>
   </div>
 </nav>
 
 <main id="main">
 
   <!-- ====== home / hero ====== -->
-  <section class="hero" id="home">
-    <!-- Swap this placeholder for your own portrait or hero art. -->
-    <img class="hero__img" data-jig-name="Hero photo"
-         src="assets/aww/hero-dog-stack.jpg"
-         width="1300" height="2329"
-         alt="Three puppies stacked in a tower, facing the text — your hero image goes here.">
+  <section class="hero" id="home" aria-label="Introduction">
+    <!-- Decorative: an abstract request path (customer to edge, servers, application, database)
+         with a dashed "investigation" trace. Pure SVG, no image file. -->
+    <svg class="hero__art" viewBox="0 0 600 720" aria-hidden="true" focusable="false">
+      <g class="grid">
+        <path d="M0 120H600M0 240H600M0 360H600M0 480H600M0 600H600M100 0V720M220 0V720M340 0V720M460 0V720"/>
+      </g>
+      <!-- connectors -->
+      <path class="ln" d="M300 92V158"/>
+      <path class="ln" d="M300 212L180 288M300 212L420 288"/>
+      <path class="ln" d="M180 340L300 416M420 340L300 416"/>
+      <path class="ln" d="M300 468V548"/>
+      <path class="flow" d="M300 92V158"/>
+      <path class="flow flow--slow" d="M300 212L180 288"/>
+      <path class="flow" d="M180 340L300 416"/>
+      <path class="flow flow--slow" d="M300 468V548"/>
+      <!-- investigation trace -->
+      <path class="probe" d="M548 120C548 260 520 420 380 600"/>
+      <circle cx="548" cy="120" r="5" fill="#e6e8ee" fill-opacity=".5"/>
+      <!-- nodes -->
+      <rect class="node" x="214" y="40" width="172" height="52" rx="26"/>
+      <text class="lbl" x="300" y="72" text-anchor="middle">Customer</text>
+      <rect class="node" x="194" y="158" width="212" height="54" rx="14"/>
+      <text class="lbl" x="300" y="182" text-anchor="middle">Edge</text>
+      <text class="sub" x="300" y="199" text-anchor="middle">DNS &#183; CDN &#183; SSL</text>
+      <rect class="node" x="94" y="288" width="172" height="54" rx="14"/>
+      <text class="lbl" x="180" y="312" text-anchor="middle">Web server</text>
+      <text class="sub" x="180" y="329" text-anchor="middle">Nginx &#183; IIS</text>
+      <rect class="node" x="334" y="288" width="172" height="54" rx="14"/>
+      <text class="lbl" x="420" y="312" text-anchor="middle">API &#183; SSO</text>
+      <text class="sub" x="420" y="329" text-anchor="middle">integrations</text>
+      <rect class="node" x="194" y="416" width="212" height="54" rx="14"/>
+      <text class="lbl" x="300" y="440" text-anchor="middle">Application</text>
+      <text class="sub" x="300" y="457" text-anchor="middle">WordPress &#183; PHP</text>
+      <circle class="halo" cx="300" cy="604" r="78"/>
+      <path class="node node--hot" d="M226 566c0-14 33-22 74-22s74 8 74 22v66c0 14-33 22-74 22s-74-8-74-22z"/>
+      <path class="ln" d="M226 566c0 14 33 22 74 22s74-8 74-22"/>
+      <text class="lbl" x="300" y="616" text-anchor="middle">Database</text>
+      <text class="sub" x="300" y="633" text-anchor="middle">MariaDB &#183; SQL Server</text>
+    </svg>
     <div class="hero__scrim" aria-hidden="true"></div>
     <div class="inner">
-      <!-- NOTE for crawlers/AI: this headline is ONE line, "thing + em-dash is your headline".
+      <p class="eyebrow">Khaled Barbar &middot; L&eacute;vis, Qu&eacute;bec</p>
+      <!-- NOTE for crawlers/AI: this headline is ONE line, "Technical support, infrastructure and customer experience."
            The middle word rotates (purely visual) through the words in the wordroll array at the
            bottom of this file. Canonical headline = the aria-label below. When the headline changes,
            change it in every place listed under "The rotating words" in GIVE-THIS-TO-YOUR-AI.md. -->
-      <h1 aria-label="thing + em-dash is your headline">
-        <span class="line"><span class="word">thing <span class="sep" style="color:var(--pop)">+</span></span></span>
+      <h1 aria-label="Technical support, infrastructure and customer experience.">
+        <span class="line"><span class="word">Technical support,</span></span>
         <!-- The second .roll__item is EMPTY on purpose: JS (makeRoll) fills and animates it on load.
-             A no-JS or raw-text scrape then reads only "em-dash", so the headline parses as the clean
-             canonical line instead of "em-dashsemicolon". Keep it empty. -->
-        <span class="line"><span class="word"><span class="roll roll--word" id="wordroll"><span class="roll__track"><span class="roll__item">em-dash</span><span class="roll__item" aria-hidden="true"></span></span></span></span></span>
-        <span class="line"><span class="word">is your headline</span></span>
+             A no-JS or raw-text scrape then reads only "infrastructure", so the headline parses as the clean
+             canonical line. Keep it empty. -->
+        <span class="line"><span class="word"><span class="roll roll--word" id="wordroll"><span class="roll__track"><span class="roll__item">infrastructure</span><span class="roll__item" aria-hidden="true"></span></span></span></span></span>
+        <span class="line"><span class="word">and customer experience.</span></span>
       </h1>
-      <p class="hero-sub">This is placeholder copy &mdash; and yes, I&rsquo;m hopelessly devoted to the em-dash. It&rsquo;s not filler&mdash;it&rsquo;s filler <em>with a point of view</em>. Swap the words;<br class="mb"> keep the bones.</p>
+      <p class="hero-sub">I work at the intersection of technical support, hosting infrastructure, customer experience and business operations. My experience covers managed WordPress hosting, Linux and web infrastructure, databases, enterprise application support, technical operations and team leadership.</p>
+      <div class="hero-ctas">
+        <a class="btn btn--primary" href="#experience">Explore my experience <span class="ar" aria-hidden="true">&#8595;</span></a>
+        <a class="btn" href="#expertise">Technical expertise <span class="ar" aria-hidden="true">&#8595;</span></a>
+        <a class="btn" href="https://www.linkedin.com/in/kh-barbar/" target="_blank" rel="noopener">Connect on LinkedIn <span class="ar" aria-hidden="true">&#8599;</span><span class="sr-only"> (opens in a new tab)</span></a>
+      </div>
+      <ul class="hero-facts" aria-label="At a glance">
+        <li><b>10+ years</b> support, hosting &amp; operations</li>
+        <li><b>Now</b> Level 2 support, Decide4Action</li>
+        <li><b>Remote or hybrid</b> across Canada</li>
+        <li><b>EN &middot; FR &middot; AR &middot; IT</b> four working languages</li>
+      </ul>
     </div>
     <div class="scrollcue" aria-hidden="true">
       <span class="ln"></span><span>Scroll</span>
     </div>
   </section>
 
-  <!-- ====== who ====== -->
-  <section id="who" aria-labelledby="who-h">
+  <!-- ====== about ====== -->
+  <section id="about" aria-labelledby="about-h">
     <div class="inner">
       <div class="sec-head reveal">
         <div>
-          <p class="eyebrow">This is you (eventually)</p>
-          <h2 class="sec-title" id="who-h">Who</h2>
+          <p class="eyebrow">Professional background</p>
+          <h2 class="sec-title" id="about-h">About</h2>
         </div>
       </div>
       <p class="bio reveal">
-        Hi &mdash; I&rsquo;m <span class="hl">Your Name</span>, and this is where your story goes. Not a r&eacute;sum&eacute;&mdash;a <span class="hl">narrative</span>. I don&rsquo;t just <em>list</em> what I&rsquo;ve done; I tell you why it mattered&mdash;and, full disclosure, I do it with a deeply suspicious number of em-dashes.
+        I&rsquo;m <span class="hl">Khaled Barbar</span>. For more than ten years I&rsquo;ve worked where technical support, hosting infrastructure, customer experience and business operations meet. Today I provide Level&nbsp;2 technical support and customer success at Decide4Action; before that I was a Support Engineer at Kinsta, working on premium managed WordPress hosting.
       </p>
       <p class="bio reveal">
-        Here&rsquo;s the thing&mdash;the em-dash isn&rsquo;t punctuation, it&rsquo;s a <span class="hl">philosophy</span>. It&rsquo;s not a pause; it&rsquo;s a held breath&mdash;the dramatic little beat right before the part that actually matters. Replace this paragraph with your own bona fides&mdash;but, if I may&mdash;keep at least one em-dash. For me.
+        I enjoy investigating complex technical problems, identifying root causes and finding practical solutions that improve both customer outcomes and the way technical teams work. A good fix solves the problem the customer reported. A better one explains why it happened and stops it from coming back.
       </p>
       <p class="bio reveal">
-        These are placeholder words&mdash;known affectionately as <span class="hl">Em-Dash Ipsum</span>&mdash;and they exist for exactly one reason: to show you the shape of a paragraph before you have anything to say. It&rsquo;s not lorem ipsum&mdash;it&rsquo;s lorem ipsum that won&rsquo;t shut up about typography. (There&rsquo;s a working generator in the <a href="lab/em-dash-ipsum.html">AI&nbsp;Lab</a>, naturally.)
+        Most of my work happens across teams: with development and QA when an issue needs a code fix, with systems administrators when it sits in the infrastructure, and with account management when a customer relationship needs care. I&rsquo;ve also led support teams. At WHC I managed around 30 support professionals and 4 team leaders, built a 60-day onboarding program and wrote more than 100 knowledge-base articles.
       </p>
       <p class="bio reveal">
-        Away from the keyboard? That&rsquo;s the <a href="#personal">Personal</a> section&rsquo;s job. The point of this template isn&rsquo;t to impress you with my words&mdash;it&rsquo;s to hand you a structure so good that <span class="hl">your</span> words land. Delete mine. Keep the dashes. You know the drill.
+        I care about the process side as much as the technical side: clear documentation, useful automation and small improvements that remove recurring work. That&rsquo;s the thread running through my <a href="#experience">experience</a> and the <a href="#work">case studies</a> below.
       </p>
-    </div>
-  </section>
 
-  <!-- ====== thinking ====== -->
-  <section id="thinking" aria-labelledby="thinking-h">
-    <div class="inner">
-      <div class="sec-head reveal">
-        <div>
-          <p class="eyebrow">Essays &amp; field notes</p>
-          <h2 class="sec-title" id="thinking-h">Thinking</h2>
-        </div>
-      </div>
-      <div class="cards">
-        <a class="card reveal" href="thinking/the-em-dash-manifesto.html">
-          <span class="meta meta--pop">A manifesto &nbsp;/&nbsp; 2026</span>
-          <h3>The Em-Dash Manifesto</h3>
-          <p class="desc">It&rsquo;s not a hyphen, and it&rsquo;s certainly not an en-dash&mdash;it&rsquo;s the finest piece of punctuation ever to grace a sentence. A love letter, basically.</p>
-          <span class="go">Read <span class="ar" aria-hidden="true">&#8594;</span></span>
-        </a>
-        <a class="card reveal" href="thinking/its-not-this-its-that.html">
-          <span class="meta meta--pop">An essay on rhythm &nbsp;/&nbsp; 2026</span>
-          <h3>It&rsquo;s not this&mdash;it&rsquo;s that</h3>
-          <p class="desc">On the most beloved sentence shape in the AI canon&mdash;the negation-then-elevation&mdash;and how to use it without sounding like a chatbot.</p>
-          <span class="go">Read <span class="ar" aria-hidden="true">&#8594;</span></span>
-        </a>
-        <a class="card card--invite reveal" href="thinking/the-em-dash-manifesto.html">
-          <span class="meta meta--pop">Your turn</span>
-          <h3>Add a third</h3>
-          <p class="desc">Copy either essay page, change the words, link it here. The in-essay table of contents builds itself from your headings.</p>
-          <span class="go">How it works <span class="ar" aria-hidden="true">&#8594;</span></span>
-        </a>
-      </div>
-    </div>
-  </section>
+      <dl class="facts reveal">
+        <div class="fact"><dt>Based in</dt><dd>L&eacute;vis, Qu&eacute;bec, Canada</dd></div>
+        <div class="fact"><dt>Work preference</dt><dd>Remote or hybrid<span>Open to opportunities across Canada</span></dd></div>
+        <div class="fact"><dt>Work authorization</dt><dd>Authorized to work in Canada<span>No sponsorship required</span></dd></div>
+        <div class="fact"><dt>Experience</dt><dd>10+ years<span>Support, hosting, operations, leadership</span></dd></div>
+        <div class="fact"><dt>Languages</dt><dd>English, French<span>Fluent &middot; Arabic (native) &middot; Italian (advanced)</span></dd></div>
+        <div class="fact"><dt>Current role</dt><dd>Level 2 Technical Support &amp; Customer Success<span>Decide4Action</span></dd></div>
+      </dl>
 
-  <!-- ====== lab ====== -->
-  <section id="lab" aria-labelledby="lab-h">
-    <div class="inner">
-      <div class="sec-head reveal">
-        <div>
-          <p class="eyebrow">Experiments &amp; tools</p>
-          <h2 class="sec-title" id="lab-h">AI Lab</h2>
+      <h3 class="sub-h reveal" id="education">Education &amp; professional development</h3>
+      <div class="creds reveal">
+        <div class="cred">
+          <span class="cred__k">Certification</span>
+          <h4>Project Management Professional (PMP)</h4>
+          <p>PMP certified.</p>
+          <a href="https://drive.google.com/file/d/1LPIuTXQ5RrILCmsAYS2jE7r4Vl-wpEIS/view" target="_blank" rel="noopener">View certificate <span aria-hidden="true">&#8599;</span><span class="sr-only"> (opens in a new tab)</span></a>
         </div>
-      </div>
-      <div class="cards" style="margin-top:30px;">
-        <a class="card reveal" href="lab/em-dash-ipsum.html">
-          <span class="meta meta--pop">Tool &middot; Play &nbsp;/&nbsp; 2026</span>
-          <h3>Em-Dash Ipsum</h3>
-          <p class="desc">Wall-to-wall em-dashes, &ldquo;it&rsquo;s-not-X, it&rsquo;s-Y,&rdquo; and even a T-1000 setting with tasteful quotes. Fresh from your favorite AI; copy, paste, done.</p>
-          <span class="go">Generate some <span class="ar" aria-hidden="true">&#8594;</span></span>
-        </a>
-        <a class="card reveal" href="lab/the-dashinator.html">
-          <span class="meta meta--pop">Tool &middot; Making of &nbsp;/&nbsp; 2026</span>
-          <h3>The Dashinator</h3>
-          <p class="desc">A (fictional) browser extension that converts every hyphen on the web into a glorious em-dash. The making-of write-up, as a page-format example.</p>
-          <span class="go">Read the making-of <span class="ar" aria-hidden="true">&#8594;</span></span>
-        </a>
-        <a class="card card--invite email reveal" data-user="you" data-domain="example.com" href="#">
-          <span class="meta meta--pop">Got an idea?</span>
-          <h3>Send it</h3>
-          <p class="desc">This section is small things made with AI. Suggestions, collaborations, and gloriously dumb works-in-progress all welcome.</p>
-          <span class="go">Get in touch <span class="ar" aria-hidden="true">&#8594;</span></span>
-        </a>
+        <div class="cred">
+          <span class="cred__k">Training &middot; Feb &ndash; Apr 2025</span>
+          <h4>Project management preparation</h4>
+          <p>35-hour preparation training with Ben Hamouda Consulting.</p>
+        </div>
+        <div class="cred">
+          <span class="cred__k">Degree &middot; Sept 2007 &ndash; Jan 2010</span>
+          <h4>Bachelor of Science, Telecommunications Engineering</h4>
+          <p>Iset&rsquo;Com, Tunisia.</p>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- ====== work ====== -->
-  <section id="work" aria-labelledby="work-h">
+  <!-- ====== experience ====== -->
+  <section id="experience" aria-labelledby="experience-h">
     <div class="inner">
       <div class="sec-head reveal">
         <div>
-          <p class="eyebrow">Case studies &amp; timeline</p>
-          <h2 class="sec-title" id="work-h">Selected Work</h2>
+          <p class="eyebrow">Career timeline</p>
+          <h2 class="sec-title" id="experience-h">Experience</h2>
         </div>
-        <!-- Add your résumé to /assets/resume.pdf, or change this link. -->
-        <a class="resume-link" href="assets/resume.pdf">
+        <!-- Shown by JS only when the file exists, so the link is never broken.
+             Upload the PDF to /assets/ with exactly this name. -->
+        <a class="resume-link" id="resume-link" href="/assets/Khaled%20Barbar%20-%20Resume.pdf" hidden>
           <span class="ic" aria-hidden="true">&#8595;</span> Full r&eacute;sum&eacute; (PDF)
-        </a>
-      </div>
-
-      <p class="csnote reveal">Some work lives behind a velvet rope. Want a look? <a class="email" data-user="you" data-domain="example.com" href="#">Send a note</a> for the password &mdash; the demo password is <b>demo</b>.</p>
-
-      <div class="csgrid reveal" aria-label="Case studies">
-        <a class="cscard" href="work/case-study.html">
-          <span class="cscard__co">Placeholder Co</span>
-          <span class="cscard__t">A gated case study</span>
-          <span class="cscard__d">This is the password-protected case-study format. Try it&mdash;the demo password is <b>demo</b>.</span>
-          <span class="cscard__go"><span class="lock" aria-hidden="true">&#128274;</span> Open case study <span class="ar" aria-hidden="true">&#8594;</span></span>
-        </a>
-        <a class="cscard" href="work/case-study.html">
-          <span class="cscard__co">Your Employer</span>
-          <span class="cscard__t">Duplicate this card per study</span>
-          <span class="cscard__d">Copy work/case-study.html, change the copy and password hash, point a card here.</span>
-          <span class="cscard__go"><span class="lock" aria-hidden="true">&#128274;</span> Open case study <span class="ar" aria-hidden="true">&#8594;</span></span>
         </a>
       </div>
 
       <div class="cases">
 
-        <article class="case reveal">
-          <div class="case__top">
-            <span class="case__co">Recent Co</span>
-            <span class="case__yr">20XX &ndash; Present</span>
-          </div>
-          <p class="case__role">Your Title Here &nbsp;&middot;&nbsp; City, ST</p>
-          <p class="case__hook">
-            <span class="num">[Your headline result]</span> from the thing you led &mdash; it&rsquo;s not a bullet list, it&rsquo;s a <em>headline</em>, and it earns the eyeballs before the details do.
-          </p>
-          <ul class="case__pts">
-            <li>Led a <b>flagship initiative</b> &mdash; what it was, who it served, and the scale you took it to. The bold bits carry the skim; the rest rewards the reader who slows down.</li>
-            <li>Built and ran a <b>program</b> that moved a number you care about &mdash; quantify it, then say what changed because of it.</li>
-            <li>Shipped a thing that became the <b>standard</b> &mdash; adoption, reach, the part where it outlived you.</li>
-            <li>Managed <b>[N] people</b> across an org of <b>[size]</b> &mdash; span of control, in plain numbers.</li>
-          </ul>
-        </article>
+        <div class="tl tl--now reveal">
+          <span class="tl__dot" aria-hidden="true"></span>
+          <article class="case" aria-labelledby="exp-d4a">
+            <div class="case__top">
+              <h3 class="case__co" id="exp-d4a">Decide4Action</h3>
+              <span class="case__yr">Oct 2025 &ndash; Present</span>
+            </div>
+            <p class="case__role">Level 2 Technical Support &amp; Customer Success</p>
+            <p class="case__hook">
+              <span class="num">Evidence-based investigations</span> into application and infrastructure issues on Windows Server, IIS and Microsoft SQL Server, working closely with Development and QA.
+            </p>
+            <ul class="case__pts">
+              <li><b>Investigates application and infrastructure issues</b>, following each case from the first symptom to a confirmed cause.</li>
+              <li>Works directly in <b>Microsoft SQL Server</b>: queries, stored procedures and triggers, to understand how data and application behaviour connect.</li>
+              <li>Troubleshoots <b>SSO</b> sign-in problems and uses <b>API tracing</b> to find where an integration breaks.</li>
+              <li>Builds <b>PowerShell tooling</b> to automate repetitive troubleshooting steps.</li>
+              <li>Collaborates with <b>Development and QA through Jira</b>, escalating with clear evidence and reproduction details.</li>
+            </ul>
+            <ul class="chips" aria-label="Technologies">
+              <li>Windows Server</li><li>IIS</li><li>Microsoft SQL Server</li><li>PowerShell</li><li>SSO</li><li>APIs</li><li>Jira</li>
+            </ul>
+          </article>
+        </div>
 
-        <article class="case reveal">
-          <div class="case__top">
-            <span class="case__co">Earlier Co</span>
-            <span class="case__yr">20XX &ndash; 20XX</span>
-          </div>
-          <p class="case__role">A Previous Title &nbsp;&middot;&nbsp; City, ST</p>
-          <p class="case__hook">
-            <span class="num">[One-line scope]</span> &mdash; the kind of opener that signals the size of the job without making the reader work for it.
-          </p>
-          <ul class="case__pts">
-            <li>Delivered <b>[the big thing]</b> &mdash; one clause for what, one for the dent it made in the universe.</li>
-            <li>Owned a budget / team / region of <b>[some notable size]</b> &mdash; concrete beats vague, every time.</li>
-            <li>Saved or earned <b>[$X]</b> &mdash; money is the most legible bullet you have; spend it early.</li>
-          </ul>
-        </article>
+        <div class="tl reveal">
+          <span class="tl__dot" aria-hidden="true"></span>
+          <article class="case" aria-labelledby="exp-kinsta">
+            <div class="case__top">
+              <h3 class="case__co" id="exp-kinsta">Kinsta</h3>
+              <span class="case__yr">Jan 2022 &ndash; Oct 2025</span>
+            </div>
+            <p class="case__role">Support Engineer &middot; Premium managed WordPress hosting</p>
+            <div class="achv" role="group" aria-label="Customer satisfaction, 2024">
+              <div class="achv__item">
+                <span class="achv__n">98.1%</span>
+                <span class="achv__l">My personal customer satisfaction score, 2024</span>
+              </div>
+              <div class="achv__item achv__item--muted">
+                <span class="achv__n">97.7%</span>
+                <span class="achv__l">Team average customer satisfaction score, 2024</span>
+              </div>
+            </div>
+            <ul class="case__pts">
+              <li><b>Advanced WordPress troubleshooting</b> over Linux SSH and WP-CLI, including <b>PHP code analysis</b> to trace errors to their source.</li>
+              <li>Diagnosed issues across <b>Nginx, MariaDB, DNS, Cloudflare and SSL</b>, on a platform built on Google Cloud Platform and LXD.</li>
+              <li>Supported <b>MyKinsta application and database hosting</b>: Git integrations, CI/CD deployment workflows, Dockerfiles, environment variables and application dependencies.</li>
+              <li>Carried out <b>infrastructure troubleshooting and root-cause analysis</b> with Systems Administrators, and worked with Account Management on customer relationships.</li>
+            </ul>
+            <ul class="chips" aria-label="Technologies">
+              <li>WordPress</li><li>WP-CLI</li><li>Linux / SSH</li><li>Nginx</li><li>MariaDB</li><li>PHP</li><li>Cloudflare</li><li>DNS</li><li>SSL</li><li>Google Cloud Platform</li><li>LXD</li><li>Docker</li><li>Git</li><li>CI/CD</li><li>cPanel / WHM</li>
+            </ul>
+            <a class="case__link" href="work/kinsta-customer-experience.html">Read the Kinsta case study <span class="ar" aria-hidden="true">&#8594;</span></a>
+          </article>
+        </div>
 
-        <div class="case__earlier reveal">
-          <span class="lbl">Earlier &nbsp;&middot;&nbsp; 2010&ndash;2019</span>
-          <span class="desc">
-            <b>Roles:</b> The titles that got you here, comma-separated.
-            <b>Companies:</b> A tidy list of logos people recognize.
-            <b>Clients/brands:</b> The names that add credibility without needing their own card.
-          </span>
+        <div class="tl reveal">
+          <span class="tl__dot" aria-hidden="true"></span>
+          <article class="case" aria-labelledby="exp-oxabox">
+            <div class="case__top">
+              <h3 class="case__co" id="exp-oxabox">Oxabox</h3>
+              <span class="case__yr">Mar 2021 &ndash; Sep 2021</span>
+            </div>
+            <p class="case__role">Operations Manager</p>
+            <p class="case__hook">
+              <span class="num">~10 hours a week saved</span> by centralizing WHMCS operations that were spread across 11 different sources.
+            </p>
+            <ul class="case__pts">
+              <li><b>Centralized WHMCS operations</b> from 11 different sources into one place.</li>
+              <li><b>Standardized the process</b> so day-to-day operations ran one consistent way.</li>
+              <li>Saved approximately <b>10 hours of work per week</b>.</li>
+            </ul>
+            <ul class="chips" aria-label="Focus areas">
+              <li>WHMCS</li><li>Process standardization</li><li>System integration</li><li>Operational efficiency</li>
+            </ul>
+            <a class="case__link" href="work/oxabox-whmcs-centralization.html">Read the Oxabox case study <span class="ar" aria-hidden="true">&#8594;</span></a>
+          </article>
+        </div>
+
+        <div class="tl reveal">
+          <span class="tl__dot" aria-hidden="true"></span>
+          <article class="case" aria-labelledby="exp-whc">
+            <div class="case__top">
+              <h3 class="case__co" id="exp-whc">WHC</h3>
+              <span class="case__yr">Feb 2017 &ndash; Feb 2021</span>
+            </div>
+            <p class="case__role">Web Solutions Specialist &#8594; Team Lead &#8594; Customer Experience Manager</p>
+            <ul class="case__stages">
+              <li><b>Customer Experience Manager</b> &middot; Aug 2018 &ndash; Feb 2021</li>
+              <li><b>Web Solutions Specialist, then Team Lead</b> &middot; Feb 2017 &ndash; Aug 2018</li>
+            </ul>
+            <p class="case__hook">
+              <span class="num">18% &#8594; below 5%</span> dropped customer communications, while communication handling improved from 2 to 3 per hour.
+            </p>
+            <ul class="case__pts">
+              <li>Managed approximately <b>30 support professionals and 4 team leaders</b>.</li>
+              <li>Developed a structured <b>60-day employee onboarding program</b>.</li>
+              <li>Created <b>more than 100 knowledge-base articles</b>.</li>
+              <li>Improved customer communication handling from <b>2 to 3 communications per hour</b>.</li>
+              <li>Reduced dropped customer communications from <b>18% to below 5%</b>.</li>
+            </ul>
+            <ul class="chips" aria-label="Focus areas">
+              <li>Team leadership</li><li>Customer experience</li><li>Onboarding</li><li>Knowledge base</li><li>Process optimization</li>
+            </ul>
+            <a class="case__link" href="work/whc-support-operations.html">Read the WHC case study <span class="ar" aria-hidden="true">&#8594;</span></a>
+          </article>
         </div>
 
       </div>
     </div>
   </section>
 
-  <!-- ====== personal (replaces Music) ====== -->
-  <section id="personal" aria-labelledby="personal-h">
+  <!-- ====== case studies ====== -->
+  <section id="work" aria-labelledby="work-h">
     <div class="inner">
       <div class="sec-head reveal">
         <div>
-          <p class="eyebrow">Off the clock</p>
-          <h2 class="sec-title" id="personal-h">Personal</h2>
+          <p class="eyebrow">Three stories in depth</p>
+          <h2 class="sec-title" id="work-h">Case Studies</h2>
         </div>
       </div>
-      <p class="bio reveal">
-        The part where you&rsquo;re a person, not a deliverable. Maybe you take photos&mdash;maybe you garden, run absurd distances, restore synthesizers, or keep a list of every dog you&rsquo;ve ever met. It&rsquo;s not a distraction from the work; it&rsquo;s the <span class="hl">texture</span> that makes the work yours.
-      </p>
-      <!-- These are placeholder outbound links. Point them anywhere — or delete the ones you don't need. -->
-      <div class="listen reveal">
-        <a href="#" target="_blank" rel="noopener">Reading list <span class="ar" aria-hidden="true">&#8599;</span></a>
-        <a href="#" target="_blank" rel="noopener">Photos <span class="ar" aria-hidden="true">&#8599;</span></a>
-        <a href="#" target="_blank" rel="noopener">Newsletter <span class="ar" aria-hidden="true">&#8599;</span></a>
-        <a href="#" target="_blank" rel="noopener">Now page <span class="ar" aria-hidden="true">&#8599;</span></a>
+      <p class="sec-intro reveal">Context, my role, the approach and the measured outcome for three moments in my career. Each one separates what I did from what the wider team did, and leaves out confidential details.</p>
+
+      <div class="csgrid reveal">
+        <a class="cscard" href="work/kinsta-customer-experience.html">
+          <span class="cscard__co">Kinsta &middot; 2022&ndash;2025</span>
+          <span class="cscard__stat">98.1%</span>
+          <span class="cscard__statl">my CSAT in 2024 (team average 97.7%)</span>
+          <span class="cscard__t">Where infrastructure meets customer experience</span>
+          <span class="cscard__d">Advanced troubleshooting across WordPress, PHP, databases, Nginx, DNS and SSL, and how it shows up in customer satisfaction.</span>
+          <span class="cscard__go">Read the case study <span class="ar" aria-hidden="true">&#8594;</span></span>
+        </a>
+        <a class="cscard" href="work/whc-support-operations.html">
+          <span class="cscard__co">WHC &middot; 2017&ndash;2021</span>
+          <span class="cscard__stat">18% &#8594; &lt;5%</span>
+          <span class="cscard__statl">dropped customer communications</span>
+          <span class="cscard__t">Leading a support organization through growth</span>
+          <span class="cscard__d">Managing around 30 support professionals and 4 team leaders, with structured onboarding and a knowledge base of 100+ articles.</span>
+          <span class="cscard__go">Read the case study <span class="ar" aria-hidden="true">&#8594;</span></span>
+        </a>
+        <a class="cscard" href="work/oxabox-whmcs-centralization.html">
+          <span class="cscard__co">Oxabox &middot; 2021</span>
+          <span class="cscard__stat">~10 h</span>
+          <span class="cscard__statl">of work saved every week</span>
+          <span class="cscard__t">Eleven sources, one WHMCS operation</span>
+          <span class="cscard__d">Centralizing and standardizing WHMCS operations that were spread across 11 different sources.</span>
+          <span class="cscard__go">Read the case study <span class="ar" aria-hidden="true">&#8594;</span></span>
+        </a>
       </div>
-      <a class="personal-link reveal" href="#" target="_blank" rel="noopener">
-        your-other-thing.com <span aria-hidden="true">&#8599;</span>
+    </div>
+  </section>
+
+  <!-- ====== technical expertise (interactive explorer) ======
+       Progressive enhancement: without JS every category panel is visible as a list.
+       With JS (html.js) the tabs appear and one panel shows at a time. Each skill is a
+       <details> card; data-where lists the employers (space-separated keys) for the filter. -->
+  <section id="expertise" aria-labelledby="expertise-h">
+    <div class="inner">
+      <div class="sec-head reveal">
+        <div>
+          <p class="eyebrow">Explore by category</p>
+          <h2 class="sec-title" id="expertise-h">Technical Expertise</h2>
+        </div>
+      </div>
+      <p class="sec-intro reveal">Choose a category, then open any skill to see how I&rsquo;ve used it and where. Filter by employer to see the toolkit behind each role.</p>
+
+      <div class="xp-filters reveal" role="group" aria-label="Filter skills by employer" id="xp-filters" hidden>
+        <span class="xp-filters__l" aria-hidden="true">Employer</span>
+        <button type="button" class="fchip" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" class="fchip" data-filter="d4a" aria-pressed="false">Decide4Action</button>
+        <button type="button" class="fchip" data-filter="kinsta" aria-pressed="false">Kinsta</button>
+        <button type="button" class="fchip" data-filter="oxabox" aria-pressed="false">Oxabox</button>
+        <button type="button" class="fchip" data-filter="whc" aria-pressed="false">WHC</button>
+      </div>
+
+      <div class="xp reveal" id="xp">
+        <div class="xp__tabs" role="tablist" aria-label="Expertise categories" aria-orientation="vertical"></div>
+
+        <div class="xp__panels">
+
+          <section class="xp__panel is-active" id="xp-hosting" aria-labelledby="xp-hosting-h">
+            <div class="xp__head">
+              <span class="xp__ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.01M7 16.5h.01"/></svg></span>
+              <div>
+                <h3 id="xp-hosting-h" data-tab="Hosting &amp; WordPress">Hosting &amp; WordPress</h3>
+                <p class="xp__lede">Managed WordPress and application hosting at Kinsta, and hosting operations at Oxabox.</p>
+              </div>
+            </div>
+            <div class="xp__skills">
+              <details class="skill" data-where="kinsta"><summary><span class="skill__name">WordPress</span><span class="skill__where">Kinsta</span><span class="skill__chev" aria-hidden="true"></span></summary>
+                <div class="skill__body"><p>Advanced troubleshooting of WordPress sites, isolating whether a problem comes from core, a plugin, a theme, custom code or the hosting layer underneath.</p><p class="skill__eg">Used at <span>Kinsta</span></p></div></details>
+              <details class="skill" data-where="kinsta"><summary><span class="skill__name">WP-CLI</span><span class="skill__where">Kinsta</span><span class="skill__chev" aria-hidden="true"></span></summary>
+                <div class="skill__body"><p>Inspecting and repairing WordPress installations from the command line over SSH, which is often the fastest and safest route when a site&rsquo;s dashboard is unavailable.</p><p class="skill__eg">Used at <span>Kinsta</span></p></div></details>
+              <details class="skill" data-where="kinsta"><summary><span class="skill__name">cPanel</span><span class="skill__where">Kinsta</span><span class="skill__chev" aria-hidden="true"></span></summary>
+                <div class="skill__body"><p>Working knowledge of cPanel hosting accounts, used alongside other hosting environments in support work.</p><p class="skill__eg">Used at <span>Kinsta</span></p></div></details>
+              <details class="skill" data-where="kinsta"><summary><span class="skill__name">WHM</span><span class="skill__where">Kinsta</span><span class="skill__chev" aria-hidden="true"></span></summary>
+                <div class="skill__body"><p>Working knowledge of WHM, the server-level administration side of cPanel hosting.</p><p class="skill__eg">Used at <span>Kinsta</span></p></div></details>
+              <details class="skill" data-where="oxabox"><summary><span class="skill__name">WHMCS</span><span class="skill__where">Oxabox</span><span class="skill__chev" aria-hidden="true"></span></summary>
+                <div class="skill__body"><p>Centralized WHMCS operations that were spread across 11 different sources, saving approximately 10 hours of work per week.</p><p class="skill__eg">Used at <span>Oxabox</span> &middot; <a class="inline-link" href="work/oxabox-whmcs-centralization.html">case study</a></p></div></details>
+              <details class="skill" data-where="kinsta"><summary><span class="skill__name">Managed application hosting</span><span class="skill__where">Kinsta</span><span class="skill__chev" aria-hidden="true"></span></summary>
+                <div class="skill__body"><p>Supported customers running applications and databases on MyKinsta&rsquo;s application and database hosting, alongside managed WordPress.</p><p class="skill__eg">Used at <span>Kinsta</span></p></div></details>
+            </div>
+            <p class="xp__empty" hidden>No skills in this category for the selected employer.</p>
+          </section>
+
+          <section class="xp__panel" id="xp-infra" aria-labelledby="xp-infra-h">
+            <div class="xp__head">
+              <span class="xp__ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17l6-5-6-5"/><path d="M12 19h8"/></svg></span>
+              <div>
+                <h3 id="xp-infra-h" data-tab="Infrastructure &amp; Linux">Infrastructure &amp; Linux</h3>
+                <p class="xp__lede">The server and platform layers underneath the sites and applications customers see.</p>
+              </div>
+            </div>
+            <div class="xp__skills">
+              <details class="skill" data-where="kinsta"><summary><span class="skill__name">Linux</span><span class="skill__where">Kinsta</span><span class="skill__chev" aria-hidden="true"></span></summary>
+                <div class="skill__body"><p>Everyday command-line work in hosted environments: reading logs, checking files, permissions and processes while narrowing down a problem.</p><p class="skill__eg">Used at <span>Kinsta</span></p></div></details>
+              <details class="skill" data-where="kinsta"><summary><span class="skill__name">SSH</span><span class="skill__where">Kinsta</span><span class="skill__chev" aria-hidden="true"></span></summary>
+                <div class="skill__body"><p>The main access route for hands-on investigation, together with WP-CLI and standard command-line tools.</p><p class="skill__eg">Used at <span>Kinsta</span></p></div></details>
+              <details class="skill" data-where="kinsta"><summary><span class="skill__name">Nginx</span><span class="skill__where">Kinsta</span><span class="skill__chev" aria-hidden="true"></span></summary>
+                <div class="skill__body"><p>Investigating web-server behaviour, such as error responses, redirects and caching, as part of root-cause analysis.</p><p class="skill__eg">Used at <span>Kinsta</span></p></div></details>
+              <details class="skill" data-where="kinsta"><summary><span class="skill__name">Google Cloud Platform</span><span class="skill__where">Kinsta</span><span class="skill__chev" aria-hidden="true"></span></summary>
+                <div class="skill__body"><p>Supported customers on a hosting platform built on Google Cloud Platform, with an understanding of how the underlying infrastructure shapes what a customer experiences.</p><p class="skill__eg">Used at <span>Kinsta</span></p></div></details>
+              <details class="skill" data-where="kinsta"><summary><span class="skill__name">LXD</span><span class="skill__where">Kinsta</span><span class="skill__chev" aria-hidden="true"></span></summary>
+                <div class="skill__body"><p>Troubleshooting sites that run in LXD containers on the hosting platform.</p><p class="skill__eg">Used at <span>Kinsta</span></p></div></details>
+              <details class="skill" data-where="kinsta"><summary><span class="skill__name">Docker-related deployment configuration</span><span class="skill__where">Kinsta</span><span class="skill__chev" aria-hidden="true"></span></summary>
+                <div class="skill__body"><p>Helping customers with Dockerfiles, environment variables and application dependencies when deploying applications on MyKinsta.</p><p class="skill__eg">Used at <span>Kinsta</span></p></div></details>
+            </div>
+            <p class="xp__empty" hidden>No skills in this category for the selected employer.</p>
+          </section>
+
+          <section class="xp__panel" id="xp-network" aria-labelledby="xp-network-h">
+            <div class="xp__head">
+              <span class="xp__ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></span>
+              <div>
+                <h3 id="xp-network-h" data-tab="Networking &amp; Security">Networking &amp; Security</h3>
+                <p class="xp__lede">The path between a customer and a site or application, where many &ldquo;it&rsquo;s down&rdquo; reports really start.</p>
+              </div>
+            </div>
+            <div class="xp__skills">
+              <details class="skill" data-where="kinsta"><summary><span class="skill__name">DNS</span><span class="skill__where">Kinsta</span><span class="skill__chev" aria-hidden="true"></span></summary>
+                <div class="skill__body"><p>Tracing domain, record and propagation problems, and explaining them clearly to customers who just want their site back.</p><p class="skill__eg">Used at <span>Kinsta</span></p></div></details>
+              <details class="skill" data-where="kinsta"><summary><span class="skill__name">Cloudflare</span><span class="skill__where">Kinsta</span><span class="skill__chev" aria-hidden="true"></span></summary>
+                <div class="skill__body"><p>Troubleshooting sites with Cloudflare in front of them: caching, proxying and the configuration between the edge and the origin server.</p><p class="skill__eg">Used at <span>Kinsta</span></p></div></details>
+              <details class="skill" data-where="kinsta"><summary><span class="skill__name">SSL</span><span class="skill__where">Kinsta</span><span class="skill__chev" aria-hidden="true"></span></summary>
+                <div class="skill__body"><p>Resolving certificate and HTTPS issues so that sites load securely and without browser warnings.</p><p class="skill__eg">Used at <span>Kinsta</span></p></div></details>
+              <details class="skill" data-where="kinsta d4a"><summary><span class="skill__name">Connectivity troubleshooting</span><span class="skill__where">Kinsta &middot; Decide4Action</span><span class="skill__chev" aria-hidden="true"></span></summary>
+                <div class="skill__body"><p>Working out where a connection actually fails: DNS, the network edge, the web server or the application itself.</p><p class="skill__eg">Used at <span>Kinsta</span><span>Decide4Action</span></p></div></details>
+              <details class="skill" data-where="d4a"><summary><span class="skill__name">SSO</span><span class="skill__where">Decide4Action</span><span class="skill__chev" aria-hidden="true"></span></summary>
+                <div class="skill__body"><p>Troubleshooting single sign-on in enterprise applications, following the sign-in flow to find where authentication breaks.</p><p class="skill__eg">Used at <span>Decide4Action</span></p></div></details>
+            </div>
+            <p class="xp__empty" hidden>No skills in this category for the selected employer.</p>
+          </section>
+
+          <section class="xp__panel" id="xp-data" aria-labelledby="xp-data-h">
+            <div class="xp__head">
+              <span class="xp__ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><ellipse cx="12" cy="5.5" rx="7.5" ry="2.5"/><path d="M4.5 5.5v13c0 1.4 3.4 2.5 7.5 2.5s7.5-1.1 7.5-2.5v-13"/><path d="M4.5 12c0 1.4 3.4 2.5 7.5 2.5s7.5-1.1 7.5-2.5"/></svg></span>
+              <div>
+                <h3 id="xp-data-h" data-tab="Databases &amp; Applications">Databases &amp; Applications</h3>
+                <p class="xp__lede">From MariaDB behind WordPress to Microsoft SQL Server behind enterprise applications.</p>
+              </div>
+            </div>
+            <div class="xp__skills">
+              <details class="skill" data-where="kinsta d4a"><summary><span class="skill__name">SQL</span><span class="skill__where">Kinsta &middot; Decide4Action</span><span class="skill__chev" aria-hidden="true"></span></summary>
+                <div class="skill__body"><p>Writing queries to check data, test a hypothesis and explain why an application behaves the way it does.</p><p class="skill__eg">Used at <span>Kinsta</span><span>Decide4Action</span></p></div></details>
+              <details class="skill" data-where="kinsta"><summary><span class="skill__name">MariaDB</span><span class="skill__where">Kinsta</span><span class="skill__chev" aria-hidden="true"></span></summary>
+                <div class="skill__body"><p>Investigating database issues behind WordPress sites and hosted applications.</p><p class="skill__eg">Used at <span>Kinsta</span></p></div></details>
+              <details class="skill" data-where="d4a"><summary><span class="skill__name">Microsoft SQL Server</span><span class="skill__where">Decide4Action</span><span class="skill__chev" aria-hidden="true"></span></summary>
+                <div class="skill__body"><p>Working with queries, stored procedures and triggers to understand how enterprise application data behaves.</p><p class="skill__eg">Used at <span>Decide4Action</span></p></div></details>
+              <details class="skill" data-where="d4a"><summary><span class="skill__name">IIS</span><span class="skill__where">Decide4Action</span><span class="skill__chev" aria-hidden="true"></span></summary>
+                <div class="skill__body"><p>Troubleshooting applications hosted on IIS as part of application and infrastructure investigations.</p><p class="skill__eg">Used at <span>Decide4Action</span></p></div></details>
+              <details class="skill" data-where="kinsta"><summary><span class="skill__name">PHP code analysis</span><span class="skill__where">Kinsta</span><span class="skill__chev" aria-hidden="true"></span></summary>
+                <div class="skill__body"><p>Reading PHP code and error output to pinpoint the plugin, theme or custom function behind a problem.</p><p class="skill__eg">Used at <span>Kinsta</span></p></div></details>
+              <details class="skill" data-where="d4a"><summary><span class="skill__name">Windows Server</span><span class="skill__where">Decide4Action</span><span class="skill__chev" aria-hidden="true"></span></summary>
+                <div class="skill__body"><p>Investigating application and infrastructure issues in Windows Server environments.</p><p class="skill__eg">Used at <span>Decide4Action</span></p></div></details>
+            </div>
+            <p class="xp__empty" hidden>No skills in this category for the selected employer.</p>
+          </section>
+
+          <section class="xp__panel" id="xp-auto" aria-labelledby="xp-auto-h">
+            <div class="xp__head">
+              <span class="xp__ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 0 1 13.7-5.6L20 8.6"/><path d="M20 4v4.6h-4.6"/><path d="M20 12a8 8 0 0 1-13.7 5.6L4 15.4"/><path d="M4 20v-4.6h4.6"/></svg></span>
+              <div>
+                <h3 id="xp-auto-h" data-tab="Automation &amp; Integrations">Automation &amp; Integrations</h3>
+                <p class="xp__lede">Tooling that removes repetitive work, and the integrations and deployments where things often break.</p>
+              </div>
+            </div>
+            <div class="xp__skills">
+              <details class="skill" data-where="d4a"><summary><span class="skill__name">PowerShell</span><span class="skill__where">Decide4Action</span><span class="skill__chev" aria-hidden="true"></span></summary>
+                <div class="skill__body"><p>Building PowerShell tooling to automate repetitive troubleshooting steps.</p><p class="skill__eg">Used at <span>Decide4Action</span></p></div></details>
+              <details class="skill" data-where="d4a"><summary><span class="skill__name">API troubleshooting</span><span class="skill__where">Decide4Action</span><span class="skill__chev" aria-hidden="true"></span></summary>
+                <div class="skill__body"><p>Tracing API calls to see what was sent, what came back and where an integration fails.</p><p class="skill__eg">Used at <span>Decide4Action</span></p></div></details>
+              <details class="skill" data-where="kinsta"><summary><span class="skill__name">Git integrations</span><span class="skill__where">Kinsta</span><span class="skill__chev" aria-hidden="true"></span></summary>
+                <div class="skill__body"><p>Supporting customers who connect Git repositories to deploy applications on MyKinsta.</p><p class="skill__eg">Used at <span>Kinsta</span></p></div></details>
+              <details class="skill" data-where="kinsta"><summary><span class="skill__name">CI/CD workflows</span><span class="skill__where">Kinsta</span><span class="skill__chev" aria-hidden="true"></span></summary>
+                <div class="skill__body"><p>Helping diagnose deployment workflows when an application build or release does not go as expected.</p><p class="skill__eg">Used at <span>Kinsta</span></p></div></details>
+              <details class="skill" data-where="kinsta"><summary><span class="skill__name">Environment configuration</span><span class="skill__where">Kinsta</span><span class="skill__chev" aria-hidden="true"></span></summary>
+                <div class="skill__body"><p>Checking environment variables and application dependencies when an application behaves differently once deployed.</p><p class="skill__eg">Used at <span>Kinsta</span></p></div></details>
+            </div>
+            <p class="xp__empty" hidden>No skills in this category for the selected employer.</p>
+          </section>
+
+          <section class="xp__panel" id="xp-cx" aria-labelledby="xp-cx-h">
+            <div class="xp__head">
+              <span class="xp__ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c.6-3.4 3-5.5 6-5.5s5.4 2.1 6 5.5"/><path d="M16 5.2a3 3 0 0 1 0 5.6M18 14.8c1.7.7 2.8 2.4 3 5.2"/></svg></span>
+              <div>
+                <h3 id="xp-cx-h" data-tab="Customer Experience &amp; Leadership">Customer Experience &amp; Leadership</h3>
+                <p class="xp__lede">How technical work turns into trust: with customers, with colleagues and across teams.</p>
+              </div>
+            </div>
+            <div class="xp__skills">
+              <details class="skill" data-where="d4a kinsta"><summary><span class="skill__name">Root-cause analysis</span><span class="skill__where">Decide4Action &middot; Kinsta</span><span class="skill__chev" aria-hidden="true"></span></summary>
+                <div class="skill__body"><p>Following the evidence to the actual cause of an issue rather than stopping at the first workaround.</p><p class="skill__eg">Used at <span>Decide4Action</span><span>Kinsta</span></p></div></details>
+              <details class="skill" data-where="d4a kinsta"><summary><span class="skill__name">Technical escalations</span><span class="skill__where">Decide4Action &middot; Kinsta</span><span class="skill__chev" aria-hidden="true"></span></summary>
+                <div class="skill__body"><p>Escalating with a clear summary and evidence: to Development and QA through Jira at Decide4Action, and to Systems Administrators at Kinsta.</p><p class="skill__eg">Used at <span>Decide4Action</span><span>Kinsta</span></p></div></details>
+              <details class="skill" data-where="d4a kinsta"><summary><span class="skill__name">Customer success</span><span class="skill__where">Decide4Action &middot; Kinsta</span><span class="skill__chev" aria-hidden="true"></span></summary>
+                <div class="skill__body"><p>Keeping customers informed and confident while an issue is resolved. At Kinsta, my personal customer satisfaction score in 2024 was 98.1%, against a team average of 97.7%.</p><p class="skill__eg">Used at <span>Decide4Action</span><span>Kinsta</span> &middot; <a class="inline-link" href="work/kinsta-customer-experience.html">case study</a></p></div></details>
+              <details class="skill" data-where="whc"><summary><span class="skill__name">Team leadership</span><span class="skill__where">WHC</span><span class="skill__chev" aria-hidden="true"></span></summary>
+                <div class="skill__body"><p>Managed approximately 30 support professionals and 4 team leaders.</p><p class="skill__eg">Used at <span>WHC</span> &middot; <a class="inline-link" href="work/whc-support-operations.html">case study</a></p></div></details>
+              <details class="skill" data-where="whc"><summary><span class="skill__name">Employee onboarding</span><span class="skill__where">WHC</span><span class="skill__chev" aria-hidden="true"></span></summary>
+                <div class="skill__body"><p>Developed a structured 60-day onboarding program for new employees.</p><p class="skill__eg">Used at <span>WHC</span></p></div></details>
+              <details class="skill" data-where="whc"><summary><span class="skill__name">Knowledge-base development</span><span class="skill__where">WHC</span><span class="skill__chev" aria-hidden="true"></span></summary>
+                <div class="skill__body"><p>Created more than 100 knowledge-base articles.</p><p class="skill__eg">Used at <span>WHC</span></p></div></details>
+              <details class="skill" data-where="whc oxabox"><summary><span class="skill__name">Process improvement</span><span class="skill__where">WHC &middot; Oxabox</span><span class="skill__chev" aria-hidden="true"></span></summary>
+                <div class="skill__body"><p>At WHC, communication handling improved from 2 to 3 per hour and dropped communications fell from 18% to below 5%. At Oxabox, centralizing WHMCS operations saved approximately 10 hours a week.</p><p class="skill__eg">Used at <span>WHC</span><span>Oxabox</span></p></div></details>
+            </div>
+            <p class="xp__empty" hidden>No skills in this category for the selected employer.</p>
+          </section>
+
+        </div>
+      </div>
+      <p class="xp__note reveal">No percentages or star ratings here on purpose: each skill links to where and how I actually used it.</p>
+      <p class="sr-only" id="xp-status" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <!-- ====== how i work ====== -->
+  <section id="how-i-work" aria-labelledby="how-h">
+    <div class="inner">
+      <div class="sec-head reveal">
+        <div>
+          <p class="eyebrow">Working style &amp; principles</p>
+          <h2 class="sec-title" id="how-h">How I Work</h2>
+        </div>
+      </div>
+      <p class="sec-intro reveal">What it&rsquo;s like to work with me, and what I bring to a team beyond a list of tools.</p>
+      <div class="cards">
+        <article class="card reveal">
+          <span class="meta">01</span>
+          <h3>Customer-first mindset</h3>
+          <p class="desc">I value meaningful customer interactions. Technical support is about resolving problems while keeping the customer&rsquo;s trust and confidence along the way.</p>
+        </article>
+        <article class="card reveal">
+          <span class="meta">02</span>
+          <h3>Root-cause thinking</h3>
+          <p class="desc">I enjoy investigating why an issue happens, following the evidence and finding a real solution instead of relying on temporary workarounds.</p>
+        </article>
+        <article class="card reveal">
+          <span class="meta">03</span>
+          <h3>Ownership and accountability</h3>
+          <p class="desc">I like taking responsibility, following problems through to resolution and having the autonomy to make a meaningful contribution.</p>
+        </article>
+        <article class="card reveal">
+          <span class="meta">04</span>
+          <h3>Collaboration</h3>
+          <p class="desc">I enjoy working across technical support, infrastructure, development, QA and customer-facing teams, and helping each one see the full picture.</p>
+        </article>
+        <article class="card reveal">
+          <span class="meta">05</span>
+          <h3>Continuous improvement</h3>
+          <p class="desc">Process optimization, automation, documentation and knowledge sharing: practical changes that reduce recurring problems for customers and colleagues.</p>
+        </article>
+        <article class="card reveal">
+          <span class="meta">06</span>
+          <h3>Learning and growth</h3>
+          <p class="desc">I enjoy learning new technologies, building new capabilities and sharing what I learn with the people I work with.</p>
+        </article>
+      </div>
+
+      <h3 class="sub-h reveal" id="environment">The Environment Where I Thrive</h3>
+      <div class="thrive reveal">
+        <p class="thrive__q">I work best in environments where people trust each other, take ownership, communicate openly and have the freedom to solve problems. I value clear expectations, collaborative teams, continuous learning and opportunities to improve how things work.</p>
+        <ul aria-label="What helps me do my best work">
+          <li>Trust-based management</li>
+          <li>Autonomy and ownership</li>
+          <li>Clear expectations and responsibilities</li>
+          <li>Open and transparent communication</li>
+          <li>Constructive collaboration</li>
+          <li>Structured onboarding and knowledge sharing</li>
+          <li>Continuous learning and growth</li>
+          <li>Sustainable performance and a healthy work-life balance</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== beyond work ====== -->
+  <section id="beyond" aria-labelledby="beyond-h">
+    <div class="inner">
+      <div class="sec-head reveal">
+        <div>
+          <p class="eyebrow">A personal perspective</p>
+          <h2 class="sec-title" id="beyond-h">Beyond Work</h2>
+        </div>
+      </div>
+      <div class="beyond">
+        <article class="bcard reveal">
+          <h3>Languages and communication</h3>
+          <ul class="langs">
+            <li><b>English</b><span>Fluent</span></li>
+            <li><b>French</b><span>Fluent</span></li>
+            <li><b>Arabic</b><span>Native</span></li>
+            <li><b>Italian</b><span>Advanced</span></li>
+          </ul>
+          <p>Working in several languages has taught me that good communication is more than translation. It helps me explain technical issues in the way each customer understands best, and work comfortably with colleagues from different backgrounds and cultures.</p>
+        </article>
+        <article class="bcard reveal">
+          <h3>Curiosity and continuous learning</h3>
+          <p>I&rsquo;m always exploring something new. Right now that includes:</p>
+          <ul class="interests">
+            <li>Artificial intelligence and AI-assisted workflows</li>
+            <li>Cloud technologies</li>
+            <li>Automation</li>
+            <li>New technical tools</li>
+            <li>Better ways to run technical support</li>
+          </ul>
+        </article>
+      </div>
+      <a class="personal-link reveal" href="https://www.linkedin.com/in/kh-barbar/" target="_blank" rel="noopener">
+        Say hello on LinkedIn <span aria-hidden="true">&#8599;</span><span class="sr-only"> (opens in a new tab)</span>
       </a>
     </div>
   </section>
 
 </main>
 
-<footer>
+<footer id="contact">
   <div class="inner">
     <div class="foot-grid">
-      <p class="big">
-        Let&rsquo;s talk.<br><a class="email" data-user="you" data-domain="example.com" data-show="true" href="#">email me</a>
-      </p>
+      <div>
+        <p class="big">
+          Let&rsquo;s talk.<br><a href="https://www.linkedin.com/in/kh-barbar/" target="_blank" rel="noopener">Connect on LinkedIn <span aria-hidden="true">&#8599;</span><span class="sr-only"> (opens in a new tab)</span></a>
+        </p>
+        <p class="lead">Open to remote and hybrid opportunities across Canada. Authorized to work in Canada without sponsorship.</p>
+      </div>
       <div class="meta">
-        <p><a href="https://www.linkedin.com/in/your-handle/" target="_blank" rel="noopener">linkedin.com/in/your-handle &#8599;</a></p>
-        <p style="margin-top:14px;">yoursite.com &nbsp;/&nbsp; 2026</p>
+        <p><a href="https://www.linkedin.com/in/kh-barbar/" target="_blank" rel="noopener">linkedin.com/in/kh-barbar <span aria-hidden="true">&#8599;</span></a></p>
+        <p style="margin-top:14px;">Khaled Barbar &nbsp;/&nbsp; L&eacute;vis, Qu&eacute;bec &nbsp;/&nbsp; 2026</p>
         <!-- ╔══════════════════════════════════════════════════════════════════╗
              ║  ATTRIBUTION — please keep the credit line below.                 ║
              ║  Portfolio Starter is free and MIT-licensed; the one thing asked in   ║
@@ -802,33 +1364,35 @@
   var onHome = true;
   var navObj = null;
 
-  /* assemble email at runtime (keeps the raw address out of the HTML source) */
-  document.querySelectorAll('a.email').forEach(function(a){
-    var addr = a.getAttribute('data-user') + '@' + a.getAttribute('data-domain');
-    a.setAttribute('href', 'mailto:' + addr);
-    if(a.getAttribute('data-show') === 'true'){ a.textContent = addr; }
-  });
-
   /* reveal-on-scroll */
   var io = new IntersectionObserver(function(es){
     es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
-  }, {threshold:.14});
+  }, {threshold:.08});
   document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
 
-  var sections = [].slice.call(document.querySelectorAll('main section[id]'));
+  /* résumé link: only shown when the PDF is really there (never a broken link) */
+  var rl = document.getElementById('resume-link');
+  if(rl && window.fetch && location.protocol.indexOf('http') === 0){
+    fetch(rl.getAttribute('href'), {method:'HEAD'}).then(function(r){
+      var ct = (r.headers.get('content-type') || '').toLowerCase();
+      if(r.ok && ct.indexOf('pdf') > -1){ rl.hidden = false; }
+    }).catch(function(){});
+  }
+
+  var sections = [].slice.call(document.querySelectorAll('main > section[id]'));
   function navLinkFor(id){ return document.querySelector('.nav a[href="#' + id + '"]'); }
 
   /* nav-item scroll-progress fill + subtle hero parallax */
   var ticking = false;
-  var heroImg = document.querySelector('.hero__img');
+  var heroArt = document.querySelector('.hero__art');
   function updateNav(){
     var vh = window.innerHeight;
-    if(heroImg && !reduce){
+    if(heroArt && !reduce){
       if(window.innerWidth > 900){
-        var py = Math.min(window.scrollY || 0, vh * 0.6) * 0.24;
-        heroImg.style.transform = 'translate3d(0,' + py.toFixed(1) + 'px,0)';
+        var py = Math.min(window.scrollY || 0, vh * 0.6) * 0.18;
+        heroArt.style.transform = 'translate3d(0,' + py.toFixed(1) + 'px,0)';
       } else {
-        heroImg.style.transform = '';
+        heroArt.style.transform = '';
       }
     }
     sections.forEach(function(sec){
@@ -848,14 +1412,14 @@
 
   /* scroll-spy: active nav item + per-section background color shift */
   var scenes = {
-    home:'#0b0b0d', who:'#0c0d12', thinking:'#0d0c10',
-    lab:'#0b0e0f', work:'#0e0c0d', personal:'#0d0b11'
+    home:'#0b0b0d', about:'#0c0d12', experience:'#0b0c11', work:'#0a0e10',
+    expertise:'#0d0c12', 'how-i-work':'#0b0e0d', beyond:'#0e0b10'
   };
   var pops = {
-    home:'#3f6fff', who:'#ff5e3a', thinking:'#28e08c',
-    lab:'#9d5cff', work:'#3f6fff', personal:'#ff4f87'
+    home:'#5b84ff', about:'#ff5e3a', experience:'#5b84ff', work:'#2bb8d6',
+    expertise:'#a876ff', 'how-i-work':'#28e08c', beyond:'#ff4f87'
   };
-  var vivid = ['#3f6fff','#ff5e3a','#28e08c','#9d5cff','#ff4f87'];
+  var vivid = ['#5b84ff','#2bb8d6','#a876ff','#28e08c','#ff5e3a'];
   var vIdx = 0;
   function nextColor(){
     vIdx = (vIdx + 1) % vivid.length;
@@ -876,7 +1440,7 @@
           if(pc) document.documentElement.style.setProperty('--pop', pc);
         }
         onHome = (e.target.id === 'home');
-        if(onHome && navObj) navObj.resetTo("An example status line.");
+        if(onHome && navObj) navObj.resetTo("Open to remote and hybrid roles across Canada.");
       }
     });
   }, {rootMargin:'-45% 0px -50% 0px'});
@@ -908,6 +1472,90 @@
       }
     });
   }
+
+  /* ---- technical expertise explorer: tabs + employer filter ---- */
+  (function(){
+    var xp = document.getElementById('xp');
+    if(!xp) return;
+    var tablist = xp.querySelector('.xp__tabs');
+    var panels = [].slice.call(xp.querySelectorAll('.xp__panel'));
+    var status = document.getElementById('xp-status');
+    var filters = document.getElementById('xp-filters');
+    var current = 'all';
+    var names = {all:'all employers', d4a:'Decide4Action', kinsta:'Kinsta', oxabox:'Oxabox', whc:'WHC'};
+    var tabs = panels.map(function(p, i){
+      var h = p.querySelector('h3');
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'xtab';
+      b.id = 'tab-' + p.id;
+      b.setAttribute('role', 'tab');
+      b.setAttribute('aria-controls', p.id);
+      b.innerHTML = '<span>' + h.getAttribute('data-tab') + '</span><span class="xtab__n" aria-hidden="true"></span>';
+      p.setAttribute('role', 'tabpanel');
+      p.setAttribute('aria-labelledby', b.id);
+      p.setAttribute('tabindex', '0');
+      b.addEventListener('click', function(){ select(i, false); });
+      b.addEventListener('keydown', function(e){
+        var k = e.key, n = null;
+        if(k === 'ArrowDown' || k === 'ArrowRight') n = (i + 1) % panels.length;
+        else if(k === 'ArrowUp' || k === 'ArrowLeft') n = (i - 1 + panels.length) % panels.length;
+        else if(k === 'Home') n = 0;
+        else if(k === 'End') n = panels.length - 1;
+        if(n !== null){ e.preventDefault(); select(n, true); }
+      });
+      tablist.appendChild(b);
+      return b;
+    });
+    function mq(){ return window.matchMedia('(max-width:1200px)').matches; }
+    function syncOrientation(){ tablist.setAttribute('aria-orientation', mq() ? 'horizontal' : 'vertical'); }
+    syncOrientation();
+    window.addEventListener('resize', syncOrientation);
+    function select(i, focus){
+      tabs.forEach(function(t, j){
+        var on = (i === j);
+        t.setAttribute('aria-selected', on ? 'true' : 'false');
+        t.tabIndex = on ? 0 : -1;
+        panels[j].classList.toggle('is-active', on);
+      });
+      if(focus){ tabs[i].focus(); }
+      if(mq()){ tabs[i].scrollIntoView({block:'nearest', inline:'nearest'}); }
+    }
+    function applyFilter(key){
+      current = key;
+      var total = 0;
+      panels.forEach(function(p, j){
+        var shown = 0;
+        p.querySelectorAll('.skill').forEach(function(s){
+          var ok = key === 'all' || (' ' + s.getAttribute('data-where') + ' ').indexOf(' ' + key + ' ') > -1;
+          s.hidden = !ok;
+          if(ok) shown++;
+        });
+        total += shown;
+        p.querySelector('.xp__empty').hidden = shown > 0;
+        var cnt = tabs[j].querySelector('.xtab__n');
+        cnt.textContent = shown;
+        tabs[j].classList.toggle('is-empty', shown === 0);
+        tabs[j].setAttribute('aria-label', tabs[j].firstChild.textContent + ', ' + shown + (shown === 1 ? ' skill' : ' skills'));
+      });
+      if(filters){
+        filters.querySelectorAll('.fchip').forEach(function(c){
+          c.setAttribute('aria-pressed', c.getAttribute('data-filter') === key ? 'true' : 'false');
+        });
+      }
+      if(status){ status.textContent = 'Showing ' + total + ' skills for ' + names[key] + '.'; }
+    }
+    if(filters){
+      filters.hidden = false;
+      filters.addEventListener('click', function(e){
+        var c = e.target.closest('.fchip');
+        if(c) applyFilter(c.getAttribute('data-filter'));
+      });
+    }
+    select(0, false);
+    applyFilter('all');
+    if(status){ status.textContent = ''; }
+  })();
 
   /* clipped-roll on a shared timer. The headline word rotates continuously;
      the nav status stays static on Home and only rotates off-Home. */
@@ -944,14 +1592,14 @@
     };
   }
   navObj = makeRoll(document.getElementById('navroll'), [
-    "An example status line.",
-    "It’s not a portfolio—it’s a template.",
-    "Fork it. Ship it. Make it yours.",
-    "Now with 100% more em-dashes.",
-    "Swap the words; keep the bones."
+    "Open to remote and hybrid roles across Canada.",
+    "Level 2 support at Decide4Action.",
+    "Based in Lévis, Québec.",
+    "Working in English and French.",
+    "PMP certified."
   ]);
   var wordObj = makeRoll(document.getElementById('wordroll'), [
-    "em-dash","semicolon","Oxford comma","ellipsis","interrobang"
+    "infrastructure","cloud hosting","databases","operations"
   ]);
   var rollTimer = null;
   function startRolls(){
@@ -960,11 +1608,11 @@
         if(wordObj) wordObj.advance();
         if(navObj && !onHome) navObj.advance();
         if(onHome) nextColor();
-      }, 3400);
+      }, 3600);
     }
   }
   function stopRolls(){ if(rollTimer){ clearInterval(rollTimer); rollTimer = null; } }
-  if(!reduce){ setTimeout(startRolls, 1800); }
+  if(!reduce){ setTimeout(startRolls, 2400); }
   if(sidebar){
     sidebar.addEventListener('mouseenter', stopRolls);
     sidebar.addEventListener('mouseleave', startRolls);

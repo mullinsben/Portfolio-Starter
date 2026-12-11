@@ -1,7 +1,6 @@
 User-agent: *
 Allow: /
 
-# /work/ stays crawlable so the per-page `noindex` is actually honored —
-# do not Disallow it, or crawlers can't read the noindex and may index it anyway.
-
-Sitemap: https://example.com/sitemap.xml
+# All pages, including the case studies under /work/, are public and indexable.
+# Add the sitemap line once the public site URL is confirmed (see DEPLOYMENT-NOTES.md):
+# Sitemap: https://YOUR-DOMAIN/sitemap.xml
