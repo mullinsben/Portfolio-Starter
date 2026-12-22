@@ -143,8 +143,9 @@
   .roll__item{flex:none;}
   .roll--status{flex:1;height:54px;}
   .roll--status .roll__item{height:54px;font-size:12px;line-height:1.45;color:var(--muted);}
-  .roll--word{display:inline-block;vertical-align:top;height:1.04em;}
-  .roll--word .roll__item{height:1.04em;line-height:1.04;white-space:nowrap;color:var(--pop);}
+  /* The box is taller than the line so descenders (g, p, y) aren't clipped; the negative margin keeps line spacing the same. */
+  .roll--word{display:inline-block;vertical-align:top;height:1.24em;margin-bottom:-.2em;}
+  .roll--word .roll__item{height:1.24em;line-height:1.04;white-space:nowrap;color:var(--pop);}
   .nav{margin-top:16px;display:flex;flex-direction:column;gap:2px;}
   .nav a{
     display:flex;align-items:center;gap:10px;
@@ -923,6 +924,7 @@
     paint();
     return {
       advance: function(){
+        if(words.length < 2) return; // one word = static headline, nothing to roll
         track.style.transition = 'transform .42s cubic-bezier(.16,.86,.26,1)';
         track.style.transform = 'translateY(-50%)';
         setTimeout(function(){
